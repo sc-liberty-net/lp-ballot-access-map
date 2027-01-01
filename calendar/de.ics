@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Delaware
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:de-2027-12-31-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Delaware: Voter count that sets the 2028 membership number
+DESCRIPTION:Voter count that sets the 2028 membership number\n\nLaw or sou
+ rce: 15 Del. C. 3001\nCheck it with the election office before relying on
+  it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#de
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#de
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Delaware: Voter count that sets the 2028 membershi
+ p number
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Delaware: Voter count that sets the 2028 membership
+  number
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:de-2028-05-27-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280527
+DTEND;VALUE=DATE:20280528
+SUMMARY:Delaware: Last Saturday in May: ordinary party changes stop (confi
+ rm)
+DESCRIPTION:Last Saturday in May: ordinary party changes stop\n\nThis date
+  was worked out or is approximate\, so confirm it first.\n\nLaw or source
+ : 15 Del. C. 2049(a)\nCheck it with the election office before relying on
+  it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#de
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#de
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Delaware: Last Saturday in May: ordinary party cha
+ nges stop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Delaware: Last Saturday in May: ordinary party chan
+ ges stop
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:de-2028-08-01-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:Delaware: Last day for LP nominating conventions\; certificates wi
+ thin 10 business days
+DESCRIPTION:Last day for LP nominating conventions\; certificates within 1
+ 0 business days\n\nLaw or source: 15 Del. C. 3301(e)\nCheck it with the e
+ lection office before relying on it.\nhttps://sc-liberty-net.github.io/lp
+ -ballot-access-map/#de
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#de
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Delaware: Last day for LP nominating conventions\;
+  certificates within 10 business days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Delaware: Last day for LP nominating conventions\; 
+ certificates within 10 business days
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:de-2028-08-22-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280822
+DTEND;VALUE=DATE:20280823
+SUMMARY:Delaware: Members counted\, 21 days before the primary (confirm)
+DESCRIPTION:Members counted\, 21 days before the primary (a September 12 p
+ rimary)\n\nThis date was worked out or is approximate\, so confirm it fir
+ st.\n\nLaw or source: 15 Del. C. 3001\nCheck it with the election office 
+ before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-
+ map/#de
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#de
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Delaware: Members counted\, 21 days before the pri
+ mary
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Delaware: Members counted\, 21 days before the prim
+ ary
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:de-2028-09-01-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280901
+DTEND;VALUE=DATE:20280902
+SUMMARY:Delaware: Unaffiliated petitions due\; end of the candidate party-
+ change exception
+DESCRIPTION:Unaffiliated petitions due\; end of the candidate party-change
+  exception\n\nLaw or source: 15 Del. C. 3002\, 2049(c)\nCheck it with the
+  election office before relying on it.\nhttps://sc-liberty-net.github.io/
+ lp-ballot-access-map/#de
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#de
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Delaware: Unaffiliated petitions due\; end of the 
+ candidate party-change exception
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Delaware: Unaffiliated petitions due\; end of the c
+ andidate party-change exception
+END:VALARM
+END:VEVENT
+END:VCALENDAR

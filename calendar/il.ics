@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Illinois
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:il-2027-02-04-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Illinois: Write-in declarations for the April 6\, 2027 local elect
+ ions (confirm)
+DESCRIPTION:Write-in declarations for the April 6\, 2027 local elections (
+ 61 days before)\n\nThis date was worked out or is approximate\, so confir
+ m it first.\n\nLaw or source: 10 ILCS 5/17-16.1\nCheck it with the electi
+ on office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ball
+ ot-access-map/#il
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#il
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Illinois: Write-in declarations for the April 6\, 
+ 2027 local elections
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Illinois: Write-in declarations for the April 6\, 2
+ 027 local elections
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:il-2028-02-22-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280222
+DTEND;VALUE=DATE:20280223
+SUMMARY:Illinois: About the first day to circulate new-party and independe
+ nt petitions (confirm)
+DESCRIPTION:About the first day to circulate new-party and independent pet
+ itions (90 days before filing closes\; computed as February 22 to 29\, co
+ nfirm with the State Board)\n\nThis date was worked out or is approximate
+ \, so confirm it first.\n\nLaw or source: 10 ILCS 5/10-4\nCheck it with t
+ he election office before relying on it.\nhttps://sc-liberty-net.github.i
+ o/lp-ballot-access-map/#il
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#il
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Illinois: About the first day to circulate new-par
+ ty and independent petitions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Illinois: About the first day to circulate new-part
+ y and independent petitions
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:il-2028-05-30-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280530
+DTEND;VALUE=DATE:20280531
+SUMMARY:Illinois: Last day to file new-party and independent petitions (co
+ nfirm)
+DESCRIPTION:Last day to file new-party and independent petitions (window o
+ pens May 22)\n\nThis date was worked out or is approximate\, so confirm i
+ t first.\n\nLaw or source: 10 ILCS 5/10-6\nCheck it with the election off
+ ice before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-acc
+ ess-map/#il
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#il
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Illinois: Last day to file new-party and independe
+ nt petitions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Illinois: Last day to file new-party and independen
+ t petitions
+END:VALARM
+END:VEVENT
+END:VCALENDAR

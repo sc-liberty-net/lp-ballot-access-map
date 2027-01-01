@@ -1,0 +1,185 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Kentucky
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ky-2026-12-31-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Kentucky: Last day to change party to vote in the May 2027 primary
+ \, and in effect to leave the major parties before the January 1 test
+DESCRIPTION:Last day to change party to vote in the May 2027 primary\, and
+  in effect to leave the major parties before the January 1 test\n\nLaw or
+  source: 2027 Election Calendar\; KRS 118.315(1)\nCheck it with the elect
+ ion office before relying on it.\nhttps://sc-liberty-net.github.io/lp-bal
+ lot-access-map/#ky
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ky
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Kentucky: Last day to change party to vote in the 
+ May 2027 primary\, and in effect to leave the major parties before the Ja
+ nuary 1 test
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Kentucky: Last day to change party to vote in the M
+ ay 2027 primary\, and in effect to leave the major parties before the Jan
+ uary 1 test
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ky-2027-01-08-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Kentucky: Primary filing closes\, 4 p.m.
+DESCRIPTION:Primary filing closes\, 4 p.m. (major parties)\n\nLaw or sourc
+ e: 2027 Election Calendar\nCheck it with the election office before relyi
+ ng on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ky
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ky
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Kentucky: Primary filing closes\, 4 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Kentucky: Primary filing closes\, 4 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ky-2027-04-01-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Kentucky: Statement of candidacy for independents and political gr
+ oups
+DESCRIPTION:Statement of candidacy for independents and political groups\n
+ \nLaw or source: KRS 118.367\nCheck it with the election office before re
+ lying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ky
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ky
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Kentucky: Statement of candidacy for independents 
+ and political groups
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Kentucky: Statement of candidacy for independents a
+ nd political groups
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ky-2027-06-08-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Kentucky: Petitions due\, 4 p.m.
+DESCRIPTION:Petitions due\, 4 p.m.\n\nLaw or source: 2027 Election Calenda
+ r\; KRS 118.365\nCheck it with the election office before relying on it.\
+ nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ky
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ky
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Kentucky: Petitions due\, 4 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Kentucky: Petitions due\, 4 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ky-2027-08-10-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Kentucky: Running mate for governor named
+DESCRIPTION:Running mate for governor named\n\nLaw or source: KRS 118.126\
+ nCheck it with the election office before relying on it.\nhttps://sc-libe
+ rty-net.github.io/lp-ballot-access-map/#ky
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ky
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Kentucky: Running mate for governor named
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Kentucky: Running mate for governor named
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ky-2027-11-02-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Kentucky: General election for governor and statewide offices
+DESCRIPTION:General election for governor and statewide offices\n\nLaw or 
+ source: 2027 Election Calendar\nCheck it with the election office before 
+ relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ky
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ky
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Kentucky: General election for governor and statew
+ ide offices
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Kentucky: General election for governor and statewi
+ de offices
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ky-2028-09-08-6@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280908
+DTEND;VALUE=DATE:20280909
+SUMMARY:Kentucky: Presidential petition of 5\,000
+DESCRIPTION:Presidential petition of 5\,000\n\nLaw or source: KRS 118.365\
+ nCheck it with the election office before relying on it.\nhttps://sc-libe
+ rty-net.github.io/lp-ballot-access-map/#ky
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ky
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Kentucky: Presidential petition of 5\,000
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Kentucky: Presidential petition of 5\,000
+END:VALARM
+END:VEVENT
+END:VCALENDAR

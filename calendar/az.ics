@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Arizona
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:az-2027-10-01-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Arizona: Registration count that decides whether the party stays o
+ n for 2028
+DESCRIPTION:Registration count that decides whether the party stays on for
+  2028\n\nLaw or source: A.R.S. 16-804(B)\nCheck it with the election offi
+ ce before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-acce
+ ss-map/#az
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#az
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Arizona: Registration count that decides whether t
+ he party stays on for 2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Arizona: Registration count that decides whether th
+ e party stays on for 2028
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:az-2027-12-01-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Arizona: Secretary of State determines which parties continue
+DESCRIPTION:Secretary of State determines which parties continue\n\nLaw or
+  source: A.R.S. 16-804(C)\nCheck it with the election office before relyi
+ ng on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#az
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#az
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Arizona: Secretary of State determines which parti
+ es continue
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Arizona: Secretary of State determines which partie
+ s continue
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:az-2028-03-20-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280320
+DTEND;VALUE=DATE:20280321
+SUMMARY:Arizona: Candidate petitions due\, 120 days before the primary (co
+ nfirm)
+DESCRIPTION:Candidate petitions due\, 120 days before the primary (worked 
+ out from July 18\, 2028\; confirm once the date is official)\n\nThis date
+  was worked out or is approximate\, so confirm it first.\n\nLaw or source
+ : A.R.S. 16-311\, 16-341\nCheck it with the election office before relyin
+ g on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#az
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#az
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Arizona: Candidate petitions due\, 120 days before
+  the primary
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Arizona: Candidate petitions due\, 120 days before 
+ the primary
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:az-2028-07-18-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280718
+DTEND;VALUE=DATE:20280719
+SUMMARY:Arizona: Primary\, if the July rule stands
+DESCRIPTION:Primary\, if the July rule stands\n\nLaw or source: HB 2022 (2
+ 026)\nCheck it with the election office before relying on it.\nhttps://sc
+ -liberty-net.github.io/lp-ballot-access-map/#az
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#az
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Arizona: Primary\, if the July rule stands
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Arizona: Primary\, if the July rule stands
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Alaska
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ak-2028-05-31-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280531
+DTEND;VALUE=DATE:20280601
+SUMMARY:Alaska: Application deadline for new party recognition
+DESCRIPTION:Application deadline for new party recognition\n\nLaw or sourc
+ e: AS 15.80.008(a)\nCheck it with the election office before relying on i
+ t.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ak
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ak
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Alaska: Application deadline for new party recogni
+ tion
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Alaska: Application deadline for new party recognit
+ ion
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ak-2028-06-01-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280601
+DTEND;VALUE=DATE:20280602
+SUMMARY:Alaska: Candidate filing deadline\, 5 p.m.
+DESCRIPTION:Candidate filing deadline\, 5 p.m.\n\nLaw or source: AS 15.25.
+ 040\nCheck it with the election office before relying on it.\nhttps://sc-
+ liberty-net.github.io/lp-ballot-access-map/#ak
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ak
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Alaska: Candidate filing deadline\, 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Alaska: Candidate filing deadline\, 5 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ak-2028-08-09-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280809
+DTEND;VALUE=DATE:20280810
+SUMMARY:Alaska: Independent presidential petition
+DESCRIPTION:Independent presidential petition (90th day)\n\nLaw or source:
+  AS 15.30.026\nCheck it with the election office before relying on it.\nh
+ ttps://sc-liberty-net.github.io/lp-ballot-access-map/#ak
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ak
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Alaska: Independent presidential petition
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Alaska: Independent presidential petition
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ak-2028-08-15-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
+SUMMARY:Alaska: Primary election
+DESCRIPTION:Primary election\n\nLaw or source: AS 15.25.020\nCheck it with
+  the election office before relying on it.\nhttps://sc-liberty-net.github
+ .io/lp-ballot-access-map/#ak
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ak
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Alaska: Primary election
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Alaska: Primary election
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ak-2028-09-01-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280901
+DTEND;VALUE=DATE:20280902
+SUMMARY:Alaska: Recognized party certifies presidential candidates and ele
+ ctors
+DESCRIPTION:Recognized party certifies presidential candidates and elector
+ s\n\nLaw or source: AS 15.30.020\nCheck it with the election office befor
+ e relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#
+ ak
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ak
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Alaska: Recognized party certifies presidential ca
+ ndidates and electors
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Alaska: Recognized party certifies presidential can
+ didates and electors
+END:VALARM
+END:VEVENT
+END:VCALENDAR

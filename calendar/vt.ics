@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Vermont
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vt-2027-12-31-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Vermont: Re-organize and file the certificate of organization for 
+ 2028
+DESCRIPTION:Re-organize and file the certificate of organization for 2028 
+ (statute: by January 1)\n\nLaw or source: 17 V.S.A. secs. 2313\, 2318\nCh
+ eck it with the election office before relying on it.\nhttps://sc-liberty
+ -net.github.io/lp-ballot-access-map/#vt
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#vt
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Vermont: Re-organize and file the certificate of o
+ rganization for 2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Vermont: Re-organize and file the certificate of or
+ ganization for 2028
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vt-2028-04-24-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280424
+DTEND;VALUE=DATE:20280425
+SUMMARY:Vermont: First day to file minor-party nominations and independent
+  petitions
+DESCRIPTION:First day to file minor-party nominations and independent peti
+ tions\n\nLaw or source: 17 V.S.A. secs. 2386(c)\, 2402\nCheck it with the
+  election office before relying on it.\nhttps://sc-liberty-net.github.io/
+ lp-ballot-access-map/#vt
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#vt
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Vermont: First day to file minor-party nominations
+  and independent petitions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Vermont: First day to file minor-party nominations 
+ and independent petitions
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vt-2028-08-01-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:Vermont: Independent presidential petitions due
+DESCRIPTION:Independent presidential petitions due\n\nLaw or source: 17 V.
+ S.A. sec. 2402(d)\nCheck it with the election office before relying on it
+ .\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#vt
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#vt
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Vermont: Independent presidential petitions due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Vermont: Independent presidential petitions due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vt-2028-08-03-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Vermont: Minor-party nominations due by 5 p.m. (confirm)
+DESCRIPTION:Minor-party nominations due by 5 p.m. (assumes an August 8 pri
+ mary)\n\nThis date was worked out or is approximate\, so confirm it first
+ .\n\nLaw or source: 17 V.S.A. sec. 2386(c)\nCheck it with the election of
+ fice before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-ac
+ cess-map/#vt
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#vt
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Vermont: Minor-party nominations due by 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Vermont: Minor-party nominations due by 5 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vt-2028-08-18-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280818
+DTEND;VALUE=DATE:20280819
+SUMMARY:Vermont: Fusion nominees choose party names
+DESCRIPTION:Fusion nominees choose party names (tenth day after the primar
+ y)\n\nLaw or source: 17 V.S.A. sec. 2474\nCheck it with the election offi
+ ce before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-acce
+ ss-map/#vt
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#vt
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Vermont: Fusion nominees choose party names
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Vermont: Fusion nominees choose party names
+END:VALARM
+END:VEVENT
+END:VCALENDAR

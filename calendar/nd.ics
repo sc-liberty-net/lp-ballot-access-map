@@ -1,0 +1,139 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: North Dakota
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nd-2027-05-15-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:North Dakota: Legislative district party caucuses due
+DESCRIPTION:Legislative district party caucuses due (organized parties)\n\
+ nLaw or source: N.D.C.C. 16.1-03-01\nCheck it with the election office be
+ fore relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-ma
+ p/#nd
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nd
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: North Dakota: Legislative district party caucuses 
+ due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: North Dakota: Legislative district party caucuses d
+ ue
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nd-2028-01-01-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:North Dakota: Presidential and primary petition signing opens
+DESCRIPTION:Presidential and primary petition signing opens\n\nLaw or sour
+ ce: N.D.C.C. 16.1-12-02\, 16.1-11-15\nCheck it with the election office b
+ efore relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-m
+ ap/#nd
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nd
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: North Dakota: Presidential and primary petition si
+ gning opens
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: North Dakota: Presidential and primary petition sig
+ ning opens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nd-2028-04-10-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280410
+DTEND;VALUE=DATE:20280411
+SUMMARY:North Dakota: Party petition and primary filings due\, 4 p.m.
+DESCRIPTION:Party petition and primary filings due\, 4 p.m.\n\nLaw or sour
+ ce: N.D.C.C. 16.1-11-30\, 16.1-11-06\nCheck it with the election office b
+ efore relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-m
+ ap/#nd
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nd
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: North Dakota: Party petition and primary filings d
+ ue\, 4 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: North Dakota: Party petition and primary filings du
+ e\, 4 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nd-2028-09-04-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280904
+DTEND;VALUE=DATE:20280905
+SUMMARY:North Dakota: Independent and presidential petitions due\, 4 p.m.
+DESCRIPTION:Independent and presidential petitions due\, 4 p.m. (Labor Day
+ )\n\nLaw or source: N.D.C.C. 16.1-12-02\, 16.1-12-04\nCheck it with the e
+ lection office before relying on it.\nhttps://sc-liberty-net.github.io/lp
+ -ballot-access-map/#nd
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nd
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: North Dakota: Independent and presidential petitio
+ ns due\, 4 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: North Dakota: Independent and presidential petition
+ s due\, 4 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nd-2028-10-17-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:North Dakota: Write-in certificates due\, 4 p.m.
+DESCRIPTION:Write-in certificates due\, 4 p.m.\n\nLaw or source: N.D.C.C. 
+ 16.1-12-02.2\nCheck it with the election office before relying on it.\nht
+ tps://sc-liberty-net.github.io/lp-ballot-access-map/#nd
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nd
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: North Dakota: Write-in certificates due\, 4 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: North Dakota: Write-in certificates due\, 4 p.m.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Ohio
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:oh-2027-02-03-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Ohio: Partisan candidates file for 2027 primaries
+DESCRIPTION:Partisan candidates file for 2027 primaries\n\nLaw or source: 
+ 2027 Candidate Requirement Guide\nCheck it with the election office befor
+ e relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#
+ oh
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#oh
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Ohio: Partisan candidates file for 2027 primaries
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Ohio: Partisan candidates file for 2027 primaries
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oh-2027-05-03-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Ohio: Independents file for 2027 partisan offices\, 4 p.m.
+DESCRIPTION:4 p.m.: independents file for 2027 partisan offices\n\nLaw or 
+ source: 2027 Candidate Requirement Guide\nCheck it with the election offi
+ ce before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-acce
+ ss-map/#oh
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#oh
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Ohio: Independents file for 2027 partisan offices\
+ , 4 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Ohio: Independents file for 2027 partisan offices\,
+  4 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oh-2027-08-04-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Ohio: Nonpartisan candidates file for local offices\, 4 p.m.
+DESCRIPTION:4 p.m.: nonpartisan candidates file for township\, village\, c
+ ity and school board seats\n\nLaw or source: 2027 Candidate Requirement G
+ uide\nCheck it with the election office before relying on it.\nhttps://sc
+ -liberty-net.github.io/lp-ballot-access-map/#oh
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#oh
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Ohio: Nonpartisan candidates file for local office
+ s\, 4 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Ohio: Nonpartisan candidates file for local offices
+ \, 4 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oh-2027-12-22-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Ohio: Likely filing deadline for the 2028 Libertarian primary (con
+ firm)
+DESCRIPTION:Likely filing deadline for the 2028 Libertarian primary (90 da
+ ys before March 21\, 2028\; computed\, primary date to be confirmed)\n\nT
+ his date was worked out or is approximate\, so confirm it first.\n\nLaw o
+ r source: R.C. 3513.05\nCheck it with the election office before relying 
+ on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#oh
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#oh
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Ohio: Likely filing deadline for the 2028 Libertar
+ ian primary
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Ohio: Likely filing deadline for the 2028 Libertari
+ an primary
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oh-2028-08-09-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280809
+DTEND;VALUE=DATE:20280810
+SUMMARY:Ohio: Party certifies its presidential ticket and electors (confir
+ m)
+DESCRIPTION:Party certifies its presidential ticket and electors (90th day
+ )\n\nThis date was worked out or is approximate\, so confirm it first.\n\
+ nLaw or source: R.C. 3505.10(B)(3)\nCheck it with the election office bef
+ ore relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map
+ /#oh
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#oh
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Ohio: Party certifies its presidential ticket and 
+ electors
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Ohio: Party certifies its presidential ticket and e
+ lectors
+END:VALARM
+END:VEVENT
+END:VCALENDAR

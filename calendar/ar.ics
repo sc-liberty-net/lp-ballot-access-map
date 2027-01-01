@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Arkansas
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ar-2027-11-01-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Arkansas: Party filing opens at noon (confirm)
+DESCRIPTION:Party filing opens at noon\n\nThis date was worked out or is a
+ pproximate\, so confirm it first.\n\nLaw or source: Ark. Code s. 7-7-203 
+ (2024 text)\nCheck it with the election office before relying on it.\nhtt
+ ps://sc-liberty-net.github.io/lp-ballot-access-map/#ar
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ar
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Arkansas: Party filing opens at noon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Arkansas: Party filing opens at noon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-2027-11-09-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Arkansas: Party filing closes at noon\; independents' notice is du
+ e in the same period (confirm)
+DESCRIPTION:Party filing closes at noon\; independents' notice is due in t
+ he same period\n\nThis date was worked out or is approximate\, so confirm
+  it first.\n\nLaw or source: Ark. Code s. 7-7-203 (2024 text)\nCheck it w
+ ith the election office before relying on it.\nhttps://sc-liberty-net.git
+ hub.io/lp-ballot-access-map/#ar
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ar
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Arkansas: Party filing closes at noon\; independen
+ ts' notice is due in the same period
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Arkansas: Party filing closes at noon\; independent
+ s' notice is due in the same period
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-2028-03-07-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280307
+DTEND;VALUE=DATE:20280308
+SUMMARY:Arkansas: Preferential primary (confirm)
+DESCRIPTION:Preferential primary\n\nThis date was worked out or is approxi
+ mate\, so confirm it first.\n\nLaw or source: Ark. Code s. 7-7-203 (2024 
+ text)\nCheck it with the election office before relying on it.\nhttps://s
+ c-liberty-net.github.io/lp-ballot-access-map/#ar
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ar
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Arkansas: Preferential primary
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Arkansas: Preferential primary
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-2028-08-07-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+SUMMARY:Arkansas: Presidential petition for groups without party status (c
+ onfirm)
+DESCRIPTION:Presidential petition for groups without party status\n\nThis 
+ date was worked out or is approximate\, so confirm it first.\n\nLaw or so
+ urce: Ark. Code s. 7-8-302(5)(B)\nCheck it with the election office befor
+ e relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#
+ ar
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ar
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Arkansas: Presidential petition for groups without
+  party status
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Arkansas: Presidential petition for groups without 
+ party status
+END:VALARM
+END:VEVENT
+END:VCALENDAR

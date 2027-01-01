@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Wisconsin
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wi-2027-01-05-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Wisconsin: Papers due for the April 6\, 2027 spring election\, 5 p
+ .m. (confirm)
+DESCRIPTION:5 p.m.: papers due for the April 6\, 2027 spring election (fir
+ st Tuesday in January)\n\nThis date was worked out or is approximate\, so
+  confirm it first.\n\nLaw or source: Wis. Stat. 8.10\nCheck it with the e
+ lection office before relying on it.\nhttps://sc-liberty-net.github.io/lp
+ -ballot-access-map/#wi
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wi
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Wisconsin: Papers due for the April 6\, 2027 sprin
+ g election\, 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Wisconsin: Papers due for the April 6\, 2027 spring
+  election\, 5 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wi-2028-01-01-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Wisconsin: First day to gather signatures on a party petition
+DESCRIPTION:First day to gather signatures on a party petition\n\nLaw or s
+ ource: Wis. Stat. 5.62(2)(a)\nCheck it with the election office before re
+ lying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#wi
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wi
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Wisconsin: First day to gather signatures on a par
+ ty petition
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Wisconsin: First day to gather signatures on a part
+ y petition
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wi-2028-04-01-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:Wisconsin: Party petition or request for status due\, 5 p.m.
+DESCRIPTION:5 p.m.: party petition\, or a request for status based on a pa
+ st 1% showing\n\nLaw or source: Wis. Stat. 5.62\nCheck it with the electi
+ on office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ball
+ ot-access-map/#wi
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wi
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Wisconsin: Party petition or request for status du
+ e\, 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Wisconsin: Party petition or request for status due
+ \, 5 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wi-2028-06-01-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280601
+DTEND;VALUE=DATE:20280602
+SUMMARY:Wisconsin: Independent papers due for all partisan offices except 
+ president\, 5 p.m.
+DESCRIPTION:5 p.m.: independent papers for all partisan offices except pre
+ sident\n\nLaw or source: Wis. Stat. 8.20\nCheck it with the election offi
+ ce before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-acce
+ ss-map/#wi
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wi
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Wisconsin: Independent papers due for all partisan
+  offices except president\, 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Wisconsin: Independent papers due for all partisan 
+ offices except president\, 5 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wi-2028-08-01-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:Wisconsin: Independent papers due for president\, 5 p.m.
+DESCRIPTION:5 p.m.: independent papers for president (circulate from July 
+ 1)\n\nLaw or source: Wis. Stat. 8.20(8)(am)\nCheck it with the election o
+ ffice before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-a
+ ccess-map/#wi
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wi
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Wisconsin: Independent papers due for president\, 
+ 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Wisconsin: Independent papers due for president\, 5
+  p.m.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

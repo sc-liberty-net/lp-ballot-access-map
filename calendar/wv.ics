@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: West Virginia
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wv-2028-01-10-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280130
+SUMMARY:West Virginia: Filing opens for primary and nonpartisan candidates
+ \, through January 29
+DESCRIPTION:Filing opens for primary and nonpartisan candidates\, through 
+ January 29\n\nLaw or source: W. Va. Code sec. 3-5-7\nCheck it with the el
+ ection office before relying on it.\nhttps://sc-liberty-net.github.io/lp-
+ ballot-access-map/#wv
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wv
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: West Virginia: Filing opens for primary and nonpar
+ tisan candidates\, through January 29
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: West Virginia: Filing opens for primary and nonpart
+ isan candidates\, through January 29
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-2028-08-01-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:West Virginia: Convention nominations\, candidate forms and fees d
+ ue
+DESCRIPTION:Convention nominations\, candidate forms and fees due\n\nLaw o
+ r source: W. Va. Code secs. 3-5-22\, 3-5-24\nCheck it with the election o
+ ffice before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-a
+ ccess-map/#wv
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wv
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: West Virginia: Convention nominations\, candidate 
+ forms and fees due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: West Virginia: Convention nominations\, candidate f
+ orms and fees due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-2028-09-19-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280919
+DTEND;VALUE=DATE:20280920
+SUMMARY:West Virginia: Write-in certificates due
+DESCRIPTION:Write-in certificates due (49th day before)\n\nLaw or source: 
+ W. Va. Code sec. 3-6-4a\nCheck it with the election office before relying
+  on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#wv
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wv
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: West Virginia: Write-in certificates due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: West Virginia: Write-in certificates due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-2028-11-07-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20281107
+DTEND;VALUE=DATE:20281108
+SUMMARY:West Virginia: General election: the 1% test for governor
+DESCRIPTION:1% test for governor\n\nLaw or source: W. Va. Code sec. 3-1-8\
+ nCheck it with the election office before relying on it.\nhttps://sc-libe
+ rty-net.github.io/lp-ballot-access-map/#wv
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wv
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: West Virginia: General election: the 1% test for g
+ overnor
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: West Virginia: General election: the 1% test for go
+ vernor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,151 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Florida
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fl-2027-04-24-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Florida: About the last day to be registered Libertarian to run fo
+ r federal office in 2028 (confirm)
+DESCRIPTION:About the last day to be registered Libertarian to run for fed
+ eral office in 2028. Treat April 1\, 2027 as the working date.\n\nThis da
+ te was worked out or is approximate\, so confirm it first.\n\nLaw or sour
+ ce: Fla. Stat. ss. 99.021\, 99.061\, 100.061\nCheck it with the election 
+ office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-
+ access-map/#fl
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#fl
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Florida: About the last day to be registered Liber
+ tarian to run for federal office in 2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Florida: About the last day to be registered Libert
+ arian to run for federal office in 2028
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fl-2027-06-12-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Florida: About the last day to be registered Libertarian to run fo
+ r state office in 2028 (confirm)
+DESCRIPTION:About the last day to be registered Libertarian to run for sta
+ te office in 2028\n\nThis date was worked out or is approximate\, so conf
+ irm it first.\n\nLaw or source: Fla. Stat. ss. 99.021\, 99.061\, 100.061\
+ nCheck it with the election office before relying on it.\nhttps://sc-libe
+ rty-net.github.io/lp-ballot-access-map/#fl
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#fl
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Florida: About the last day to be registered Liber
+ tarian to run for state office in 2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Florida: About the last day to be registered Libert
+ arian to run for state office in 2028
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fl-2028-04-24-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280424
+DTEND;VALUE=DATE:20280429
+SUMMARY:Florida: Federal qualifying opens at noon\, and closes at noon Apr
+ il 28 (confirm)
+DESCRIPTION:Federal qualifying opens at noon\, and closes at noon April 28
+  (120th to 116th day before an August 22 primary)\n\nThis date was worked
+  out or is approximate\, so confirm it first.\n\nLaw or source: Fla. Stat
+ . ss. 99.061\, 100.061\nCheck it with the election office before relying 
+ on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#fl
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#fl
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Florida: Federal qualifying opens at noon\, and cl
+ oses at noon April 28
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Florida: Federal qualifying opens at noon\, and clo
+ ses at noon April 28
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fl-2028-06-12-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280612
+DTEND;VALUE=DATE:20280617
+SUMMARY:Florida: State qualifying opens at noon\, and closes at noon June 
+ 16 (confirm)
+DESCRIPTION:State qualifying opens at noon\, and closes at noon June 16\n\
+ nThis date was worked out or is approximate\, so confirm it first.\n\nLaw
+  or source: Fla. Stat. ss. 99.061\, 100.061\nCheck it with the election o
+ ffice before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-a
+ ccess-map/#fl
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#fl
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Florida: State qualifying opens at noon\, and clos
+ es at noon June 16
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Florida: State qualifying opens at noon\, and close
+ s at noon June 16
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fl-2028-08-24-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280824
+DTEND;VALUE=DATE:20280825
+SUMMARY:Florida: LP certificate for president and electors\, 5 p.m.
+DESCRIPTION:LP certificate for president and electors\, 5 p.m.\n\nLaw or s
+ ource: Fla. Stat. s. 103.021(4)(a)\nCheck it with the election office bef
+ ore relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map
+ /#fl
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#fl
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Florida: LP certificate for president and electors
+ \, 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Florida: LP certificate for president and electors\
+ , 5 p.m.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

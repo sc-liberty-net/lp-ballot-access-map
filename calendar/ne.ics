@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Nebraska
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ne-2027-11-30-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Nebraska: File or withdraw a members-only candidate rule
+DESCRIPTION:File or withdraw a members-only candidate rule (must be before
+  December 1)\n\nLaw or source: Neb. Rev. Stat. 32-702\nCheck it with the 
+ election office before relying on it.\nhttps://sc-liberty-net.github.io/l
+ p-ballot-access-map/#ne
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ne
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Nebraska: File or withdraw a members-only candidat
+ e rule
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Nebraska: File or withdraw a members-only candidate
+  rule
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ne-2027-12-03-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Nebraska: Last day for candidates to switch from another party
+DESCRIPTION:Last day for candidates to switch from another party\n\nLaw or
+  source: Neb. Rev. Stat. 32-612\nCheck it with the election office before
+  relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#n
+ e
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ne
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Nebraska: Last day for candidates to switch from a
+ nother party
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Nebraska: Last day for candidates to switch from an
+ other party
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ne-2028-01-05-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280106
+SUMMARY:Nebraska: Primary filing opens
+DESCRIPTION:Primary filing opens\n\nLaw or source: Neb. Rev. Stat. 32-606\
+ nCheck it with the election office before relying on it.\nhttps://sc-libe
+ rty-net.github.io/lp-ballot-access-map/#ne
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ne
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Nebraska: Primary filing opens
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Nebraska: Primary filing opens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ne-2028-02-15-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280215
+DTEND;VALUE=DATE:20280216
+SUMMARY:Nebraska: Filing closes for current officeholders
+DESCRIPTION:Filing closes for current officeholders\n\nLaw or source: Neb.
+  Rev. Stat. 32-606\nCheck it with the election office before relying on i
+ t.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ne
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ne
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Nebraska: Filing closes for current officeholders
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Nebraska: Filing closes for current officeholders
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ne-2028-03-01-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280302
+SUMMARY:Nebraska: Filing closes for everyone else
+DESCRIPTION:Filing closes for everyone else\n\nLaw or source: Neb. Rev. St
+ at. 32-606\nCheck it with the election office before relying on it.\nhttp
+ s://sc-liberty-net.github.io/lp-ballot-access-map/#ne
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ne
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Nebraska: Filing closes for everyone else
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Nebraska: Filing closes for everyone else
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ne-2028-08-01-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:Nebraska: Partisan and presidential petitions due
+DESCRIPTION:Partisan and presidential petitions due\n\nLaw or source: Neb.
+  Rev. Stat. 32-617\, 32-620\nCheck it with the election office before rel
+ ying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ne
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ne
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Nebraska: Partisan and presidential petitions due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Nebraska: Partisan and presidential petitions due
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Texas
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tx-2027-12-14-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Texas: Latest possible filing deadline for 2028 candidates (confir
+ m)
+DESCRIPTION:Latest possible filing deadline for 2028 primary candidates\, 
+ convention candidates and independents' declarations. The exact date was 
+ not published in what was read.\n\nThis date was worked out or is approxi
+ mate\, so confirm it first.\n\nLaw or source: Tex. Elec. Code 172.023\, 1
+ 81.033\, 142.002 (Secretary of State guide)\nCheck it with the election o
+ ffice before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-a
+ ccess-map/#tx
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#tx
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Texas: Latest possible filing deadline for 2028 ca
+ ndidates
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Texas: Latest possible filing deadline for 2028 can
+ didates
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tx-2028-03-07-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280307
+DTEND;VALUE=DATE:20280308
+SUMMARY:Texas: Primary: voting in it bars you from Libertarian conventions
+  that year
+DESCRIPTION:Primary. Voting in it bars a person from Libertarian conventio
+ ns and nominations for the year.\n\nLaw or source: Secretary of State can
+ didate guide\nCheck it with the election office before relying on it.\nht
+ tps://sc-liberty-net.github.io/lp-ballot-access-map/#tx
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#tx
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Texas: Primary: voting in it bars you from Liberta
+ rian conventions that year
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Texas: Primary: voting in it bars you from Libertar
+ ian conventions that year
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tx-2028-03-14-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280314
+DTEND;VALUE=DATE:20280315
+SUMMARY:Texas: Libertarian precinct conventions (confirm)
+DESCRIPTION:Libertarian precinct conventions (second Tuesday in March\, wo
+ rked out from the rule)\n\nThis date was worked out or is approximate\, s
+ o confirm it first.\n\nLaw or source: Tex. Elec. Code 181.061\nCheck it w
+ ith the election office before relying on it.\nhttps://sc-liberty-net.git
+ hub.io/lp-ballot-access-map/#tx
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#tx
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Texas: Libertarian precinct conventions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Texas: Libertarian precinct conventions
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tx-2028-04-08-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280408
+DTEND;VALUE=DATE:20280409
+SUMMARY:Texas: State convention (confirm)
+DESCRIPTION:State convention (second Saturday in April\, worked out from t
+ he rule)\n\nThis date was worked out or is approximate\, so confirm it fi
+ rst.\n\nLaw or source: Tex. Elec. Code 181.061\nCheck it with the electio
+ n office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballo
+ t-access-map/#tx
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#tx
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Texas: State convention
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Texas: State convention
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tx-2028-05-08-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:Texas: Independent presidential petition due\, 113\,887 signatures
+DESCRIPTION:Independent presidential petition due\, 113\,887 signatures\n\
+ nLaw or source: Tex. Elec. Code 192.032\; Secretary of State guide\nCheck
+  it with the election office before relying on it.\nhttps://sc-liberty-ne
+ t.github.io/lp-ballot-access-map/#tx
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#tx
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Texas: Independent presidential petition due\, 113
+ \,887 signatures
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Texas: Independent presidential petition due\, 113\
+ ,887 signatures
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tx-2028-08-21-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280821
+DTEND;VALUE=DATE:20280822
+SUMMARY:Texas: Last day for write-in declarations for president
+DESCRIPTION:Last day for write-in declarations for president\n\nLaw or sou
+ rce: Secretary of State candidate guide\nCheck it with the election offic
+ e before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-acces
+ s-map/#tx
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#tx
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Texas: Last day for write-in declarations for pres
+ ident
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Texas: Last day for write-in declarations for presi
+ dent
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Mississippi
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ms-2027-01-04-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Mississippi: Qualifying opens for 2027 state\, legislative and cou
+ nty offices
+DESCRIPTION:Qualifying opens for 2027 state\, legislative and county offic
+ es\n\nLaw or source: 2027 Elections Calendar\nCheck it with the election 
+ office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-
+ access-map/#ms
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ms
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Mississippi: Qualifying opens for 2027 state\, leg
+ islative and county offices
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Mississippi: Qualifying opens for 2027 state\, legi
+ slative and county offices
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-2027-02-01-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Mississippi: Qualifying closes at 5 p.m.\, for party candidates an
+ d independents
+DESCRIPTION:Qualifying closes at 5 p.m.\, for party candidates and indepen
+ dents\n\nLaw or source: 2027 Elections Calendar\; Miss. Code s. 23-15-299
+ \nCheck it with the election office before relying on it.\nhttps://sc-lib
+ erty-net.github.io/lp-ballot-access-map/#ms
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ms
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Mississippi: Qualifying closes at 5 p.m.\, for par
+ ty candidates and independents
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Mississippi: Qualifying closes at 5 p.m.\, for part
+ y candidates and independents
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-2027-08-03-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Mississippi: Primary election
+DESCRIPTION:Primary election\n\nLaw or source: 2027 Elections Calendar\nCh
+ eck it with the election office before relying on it.\nhttps://sc-liberty
+ -net.github.io/lp-ballot-access-map/#ms
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ms
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Mississippi: Primary election
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Mississippi: Primary election
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-2027-08-19-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Mississippi: School district qualifying closes at 5 p.m.
+DESCRIPTION:School district qualifying closes at 5 p.m.\n\nLaw or source: 
+ 2027 Elections Calendar\nCheck it with the election office before relying
+  on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ms
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ms
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Mississippi: School district qualifying closes at 
+ 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Mississippi: School district qualifying closes at 5
+  p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-2027-11-02-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Mississippi: General election
+DESCRIPTION:General election\n\nLaw or source: 2027 Elections Calendar\nCh
+ eck it with the election office before relying on it.\nhttps://sc-liberty
+ -net.github.io/lp-ballot-access-map/#ms
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ms
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Mississippi: General election
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Mississippi: General election
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-2027-12-15-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Mississippi: Presidential primary qualifying opens
+DESCRIPTION:Presidential primary qualifying opens\n\nLaw or source: 2027 E
+ lections Calendar\; Miss. Code s. 23-15-1093(4)\nCheck it with the electi
+ on office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ball
+ ot-access-map/#ms
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ms
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Mississippi: Presidential primary qualifying opens
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Mississippi: Presidential primary qualifying opens
+END:VALARM
+END:VEVENT
+END:VCALENDAR

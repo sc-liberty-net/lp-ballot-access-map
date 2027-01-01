@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: District of Columbia
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dc-2028-06-06-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280606
+DTEND;VALUE=DATE:20280607
+SUMMARY:District of Columbia: D.C. primary
+DESCRIPTION:D.C. primary (first Tuesday in June of a presidential year)\n\
+ nLaw or source: D.C. Code sec. 1-1001.10\nCheck it with the election offi
+ ce before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-acce
+ ss-map/#dc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#dc
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: District of Columbia: D.C. primary
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: District of Columbia: D.C. primary
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dc-2028-06-16-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280616
+DTEND;VALUE=DATE:20280617
+SUMMARY:District of Columbia: Signatures for direct nomination begin to co
+ unt
+DESCRIPTION:Signatures for direct nomination begin to count (144 days befo
+ re)\n\nLaw or source: D.C. Code sec. 1-1001.08(j)\nCheck it with the elec
+ tion office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ba
+ llot-access-map/#dc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#dc
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: District of Columbia: Signatures for direct nomina
+ tion begin to count
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: District of Columbia: Signatures for direct nominat
+ ion begin to count
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dc-2028-08-09-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280809
+DTEND;VALUE=DATE:20280810
+SUMMARY:District of Columbia: Direct nomination and presidential petitions
+  due
+DESCRIPTION:Direct nomination and presidential petitions due (90 days befo
+ re)\n\nLaw or source: D.C. Code sec. 1-1001.08(f)\, (j)\nCheck it with th
+ e election office before relying on it.\nhttps://sc-liberty-net.github.io
+ /lp-ballot-access-map/#dc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#dc
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: District of Columbia: Direct nomination and presid
+ ential petitions due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: District of Columbia: Direct nomination and preside
+ ntial petitions due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dc-2028-11-07-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20281107
+DTEND;VALUE=DATE:20281108
+SUMMARY:District of Columbia: General election: the 7\,500-vote test
+DESCRIPTION:7\,500-vote test\n\nLaw or source: D.C. Code sec. 1-1001.08(d)
+ \nCheck it with the election office before relying on it.\nhttps://sc-lib
+ erty-net.github.io/lp-ballot-access-map/#dc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#dc
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: District of Columbia: General election: the 7\,500
+ -vote test
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: District of Columbia: General election: the 7\,500-
+ vote test
+END:VALARM
+END:VEVENT
+END:VCALENDAR

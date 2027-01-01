@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Kansas
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ks-2027-11-02-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Kansas: City and school general elections
+DESCRIPTION:City and school general elections\n\nLaw or source: K.S.A. 25-
+ 2107\nCheck it with the election office before relying on it.\nhttps://sc
+ -liberty-net.github.io/lp-ballot-access-map/#ks
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ks
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Kansas: City and school general elections
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Kansas: City and school general elections
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ks-2028-06-01-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280601
+DTEND;VALUE=DATE:20280602
+SUMMARY:Kansas: Certificates of nomination\, acceptances\, and new-party p
+ etitions due at noon\; party changes freeze
+DESCRIPTION:Noon: certificates of nomination\, acceptances and new-party p
+ etitions due\; party changes freeze\n\nLaw or source: K.S.A. 25-302a\, 25
+ -305(a)\, 25-3304(b)\nCheck it with the election office before relying on
+  it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ks
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ks
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Kansas: Certificates of nomination\, acceptances\,
+  and new-party petitions due at noon\; party changes freeze
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Kansas: Certificates of nomination\, acceptances\, 
+ and new-party petitions due at noon\; party changes freeze
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ks-2028-07-31-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280731
+DTEND;VALUE=DATE:20280801
+SUMMARY:Kansas: Independent petitions due at noon (confirm)
+DESCRIPTION:Noon: independent petitions due (Monday before the August 1 pr
+ imary\, worked out from the rule)\n\nThis date was worked out or is appro
+ ximate\, so confirm it first.\n\nLaw or source: K.S.A. 25-305(b)\nCheck i
+ t with the election office before relying on it.\nhttps://sc-liberty-net.
+ github.io/lp-ballot-access-map/#ks
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ks
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Kansas: Independent petitions due at noon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Kansas: Independent petitions due at noon
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,162 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Virginia
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:va-2027-01-01-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Virginia: First day to collect signatures for November 2027 races
+DESCRIPTION:First day to collect signatures for November 2027 races\n\nLaw
+  or source: Va. Code 24.2-506(A)\nCheck it with the election office befor
+ e relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#
+ va
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#va
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Virginia: First day to collect signatures for Nove
+ mber 2027 races
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Virginia: First day to collect signatures for Novem
+ ber 2027 races
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:va-2027-03-02-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Virginia: Filing deadline for May 2027 town elections
+DESCRIPTION:Filing deadline for May 2027 town elections (first Tuesday in 
+ March)\n\nLaw or source: Va. Code 24.2-507\nCheck it with the election of
+ fice before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-ac
+ cess-map/#va
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#va
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Virginia: Filing deadline for May 2027 town electi
+ ons
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Virginia: Filing deadline for May 2027 town electio
+ ns
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:va-2027-06-15-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Virginia: Petitions due at 7:00 p.m. for November 2027 races
+DESCRIPTION:Petitions due at 7:00 p.m. for November 2027 races\n\nLaw or s
+ ource: Va. Code 24.2-507\nCheck it with the election office before relyin
+ g on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#va
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#va
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Virginia: Petitions due at 7:00 p.m. for November 
+ 2027 races
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Virginia: Petitions due at 7:00 p.m. for November 2
+ 027 races
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:va-2027-11-02-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Virginia: General Assembly and local elections
+DESCRIPTION:General Assembly and local elections\n\nLaw or source: Va. Cod
+ e 24.2-214 and 24.2-215\nCheck it with the election office before relying
+  on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#va
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#va
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Virginia: General Assembly and local elections
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Virginia: General Assembly and local elections
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:va-2028-01-01-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Virginia: First day to collect presidential and U.S
+DESCRIPTION:First day to collect presidential and U.S. House signatures\n\
+ nLaw or source: Va. Code 24.2-242\; 24.2-506\nCheck it with the election 
+ office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-
+ access-map/#va
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#va
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Virginia: First day to collect presidential and U.
+ S
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Virginia: First day to collect presidential and U.S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:va-2028-08-25-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280825
+DTEND;VALUE=DATE:20280826
+SUMMARY:Virginia: Presidential petition due at noon (confirm)
+DESCRIPTION:Presidential petition due at noon (74 days before\, by calcula
+ tion)\n\nThis date was worked out or is approximate\, so confirm it first
+ .\n\nLaw or source: Va. Code 24.2-242(C)\nCheck it with the election offi
+ ce before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-acce
+ ss-map/#va
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#va
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Virginia: Presidential petition due at noon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Virginia: Presidential petition due at noon
+END:VALARM
+END:VEVENT
+END:VCALENDAR

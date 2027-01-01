@@ -1,0 +1,139 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Rhode Island
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ri-2028-01-01-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Rhode Island: Party petition signatures begin to count under the s
+ tatute
+DESCRIPTION:Party petition signatures begin to count under the statute\n\n
+ Law or source: R.I. Gen. Laws sec. 17-1-2(9)\nCheck it with the election 
+ office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-
+ access-map/#ri
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ri
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Rhode Island: Party petition signatures begin to c
+ ount under the statute
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Rhode Island: Party petition signatures begin to co
+ unt under the statute
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ri-2028-06-01-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280601
+DTEND;VALUE=DATE:20280602
+SUMMARY:Rhode Island: Party petition due if the party wants a primary
+DESCRIPTION:Party petition due if the party wants a primary\n\nLaw or sour
+ ce: R.I. Gen. Laws sec. 17-1-2(9)\nCheck it with the election office befo
+ re relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/
+ #ri
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ri
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Rhode Island: Party petition due if the party want
+ s a primary
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Rhode Island: Party petition due if the party wants
+  a primary
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ri-2028-06-26-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280626
+DTEND;VALUE=DATE:20280629
+SUMMARY:Rhode Island: Declarations of candidacy open\, through June 28
+DESCRIPTION:Declarations of candidacy open\, through June 28\n\nLaw or sou
+ rce: R.I. Gen. Laws sec. 17-14-1\nCheck it with the election office befor
+ e relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#
+ ri
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ri
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Rhode Island: Declarations of candidacy open\, thr
+ ough June 28
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Rhode Island: Declarations of candidacy open\, thro
+ ugh June 28
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ri-2028-08-01-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:Rhode Island: Party petition due if there is no primary
+DESCRIPTION:Party petition due if there is no primary\n\nLaw or source: R.
+ I. Gen. Laws sec. 17-1-2(9)\nCheck it with the election office before rel
+ ying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ri
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ri
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Rhode Island: Party petition due if there is no pr
+ imary
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Rhode Island: Party petition due if there is no pri
+ mary
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ri-2028-09-08-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280908
+DTEND;VALUE=DATE:20280909
+SUMMARY:Rhode Island: Independent presidential papers due
+DESCRIPTION:Independent presidential papers due\n\nLaw or source: R.I. Gen
+ . Laws sec. 17-14-11\nCheck it with the election office before relying on
+  it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ri
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ri
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Rhode Island: Independent presidential papers due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Rhode Island: Independent presidential papers due
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: South Dakota
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sd-2028-01-01-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:South Dakota: Candidate petition signing opens
+DESCRIPTION:Candidate petition signing opens\n\nLaw or source: SDCL 12-6-4
+ .1\, 12-7-1.1\nCheck it with the election office before relying on it.\nh
+ ttps://sc-liberty-net.github.io/lp-ballot-access-map/#sd
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#sd
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: South Dakota: Candidate petition signing opens
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: South Dakota: Candidate petition signing opens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sd-2028-03-28-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280328
+DTEND;VALUE=DATE:20280329
+SUMMARY:South Dakota: Optional primary petitions for small-party candidate
+ s\; new party declarations due
+DESCRIPTION:Optional primary petitions for small-party candidates\; new pa
+ rty declarations due\n\nLaw or source: SDCL 12-5-25\, 12-5-1\nCheck it wi
+ th the election office before relying on it.\nhttps://sc-liberty-net.gith
+ ub.io/lp-ballot-access-map/#sd
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#sd
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: South Dakota: Optional primary petitions for small
+ -party candidates\; new party declarations due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: South Dakota: Optional primary petitions for small-
+ party candidates\; new party declarations due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sd-2028-04-25-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280425
+DTEND;VALUE=DATE:20280426
+SUMMARY:South Dakota: Independent petitions due\, 5 p.m.
+DESCRIPTION:Independent petitions due\, 5 p.m.\n\nLaw or source: SDCL 12-7
+ -1\nCheck it with the election office before relying on it.\nhttps://sc-l
+ iberty-net.github.io/lp-ballot-access-map/#sd
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#sd
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: South Dakota: Independent petitions due\, 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: South Dakota: Independent petitions due\, 5 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sd-2028-08-08-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280808
+DTEND;VALUE=DATE:20280809
+SUMMARY:South Dakota: Convention nominations due\, 5 p.m. Central
+DESCRIPTION:Convention nominations due\, 5 p.m. Central. Notice of the con
+ vention goes in 15 business days before it\; results within three days af
+ ter it\n\nLaw or source: SDCL 12-5-25\, 12-5-17\, 12-5-22\nCheck it with 
+ the election office before relying on it.\nhttps://sc-liberty-net.github.
+ io/lp-ballot-access-map/#sd
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#sd
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: South Dakota: Convention nominations due\, 5 p.m. 
+ Central
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: South Dakota: Convention nominations due\, 5 p.m. C
+ entral
+END:VALARM
+END:VEVENT
+END:VCALENDAR

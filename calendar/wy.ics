@@ -1,0 +1,131 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Wyoming
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wy-2027-03-01-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Wyoming: First day to circulate a new-party petition
+DESCRIPTION:First day to circulate a new-party petition\n\nLaw or source: 
+ W.S. 22-4-402\nCheck it with the election office before relying on it.\nh
+ ttps://sc-liberty-net.github.io/lp-ballot-access-map/#wy
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wy
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Wyoming: First day to circulate a new-party petiti
+ on
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Wyoming: First day to circulate a new-party petitio
+ n
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wy-2028-05-01-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Wyoming: New-party petition due
+DESCRIPTION:New-party petition due\n\nLaw or source: W.S. 22-4-402\nCheck 
+ it with the election office before relying on it.\nhttps://sc-liberty-net
+ .github.io/lp-ballot-access-map/#wy
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wy
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Wyoming: New-party petition due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Wyoming: New-party petition due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wy-2028-05-17-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280517
+DTEND;VALUE=DATE:20280518
+SUMMARY:Wyoming: Last day to change party before filing opens
+DESCRIPTION:Last day to change party before filing opens\n\nLaw or source:
+  W.S. 22-5-214\, 22-5-209\nCheck it with the election office before relyi
+ ng on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#wy
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wy
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Wyoming: Last day to change party before filing op
+ ens
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Wyoming: Last day to change party before filing ope
+ ns
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wy-2028-08-21-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280821
+DTEND;VALUE=DATE:20280822
+SUMMARY:Wyoming: LP nominees certified
+DESCRIPTION:LP nominees certified (day before the primary)\n\nLaw or sourc
+ e: W.S. 22-4-304\nCheck it with the election office before relying on it.
+ \nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#wy
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wy
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Wyoming: LP nominees certified
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Wyoming: LP nominees certified
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wy-2028-08-29-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280829
+DTEND;VALUE=DATE:20280830
+SUMMARY:Wyoming: Independent petitions due
+DESCRIPTION:Independent petitions due\n\nLaw or source: W.S. 22-5-307\nChe
+ ck it with the election office before relying on it.\nhttps://sc-liberty-
+ net.github.io/lp-ballot-access-map/#wy
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wy
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Wyoming: Independent petitions due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Wyoming: Independent petitions due
+END:VALARM
+END:VEVENT
+END:VCALENDAR

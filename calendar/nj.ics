@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: New Jersey
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nj-2027-06-08-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:New Jersey: Independent petitions due by 4 p.m. for the November 2
+ 027 legislative and local elections (confirm)
+DESCRIPTION:Independent petitions due by 4 p.m. for the November 2027 legi
+ slative and local elections (primary day on the usual calendar\; confirm 
+ against the state's 2027 timeline)\n\nThis date was worked out or is appr
+ oximate\, so confirm it first.\n\nLaw or source: N.J.S.A. 19:13-9\nCheck 
+ it with the election office before relying on it.\nhttps://sc-liberty-net
+ .github.io/lp-ballot-access-map/#nj
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nj
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Jersey: Independent petitions due by 4 p.m. fo
+ r the November 2027 legislative and local elections
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Jersey: Independent petitions due by 4 p.m. for
+  the November 2027 legislative and local elections
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nj-2027-07-26-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:New Jersey: School board petitions due for November elections
+DESCRIPTION:School board petitions due for November elections (last Monday
+  in July)\n\nLaw or source: N.J.S.A. 19:60-7\nCheck it with the election 
+ office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-
+ access-map/#nj
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nj
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Jersey: School board petitions due for Novembe
+ r elections
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Jersey: School board petitions due for November
+  elections
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nj-2027-11-02-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:New Jersey: Next election at which the 10% party test is measured
+DESCRIPTION:Next election at which the 10% party test is measured\n\nLaw o
+ r source: N.J.S.A. 19:12-1\nCheck it with the election office before rely
+ ing on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#nj
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nj
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Jersey: Next election at which the 10% party t
+ est is measured
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Jersey: Next election at which the 10% party te
+ st is measured
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nj-2028-06-06-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280606
+DTEND;VALUE=DATE:20280607
+SUMMARY:New Jersey: Independent petitions due for U.S (confirm)
+DESCRIPTION:Independent petitions due for U.S. House and Senate (primary d
+ ay on the usual calendar\; confirm)\n\nThis date was worked out or is app
+ roximate\, so confirm it first.\n\nLaw or source: N.J.S.A. 19:13-9\nCheck
+  it with the election office before relying on it.\nhttps://sc-liberty-ne
+ t.github.io/lp-ballot-access-map/#nj
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nj
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Jersey: Independent petitions due for U.S
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Jersey: Independent petitions due for U.S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nj-2028-07-31-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280731
+DTEND;VALUE=DATE:20280801
+SUMMARY:New Jersey: Independent presidential petitions due by 4 p.m. (conf
+ irm)
+DESCRIPTION:Independent presidential petitions due by 4 p.m.\n\nThis date 
+ was worked out or is approximate\, so confirm it first.\n\nLaw or source:
+  N.J.S.A. 19:13-9\nCheck it with the election office before relying on it
+ .\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#nj
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nj
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Jersey: Independent presidential petitions due
+  by 4 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Jersey: Independent presidential petitions due 
+ by 4 p.m.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

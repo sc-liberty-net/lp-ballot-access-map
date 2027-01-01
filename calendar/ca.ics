@@ -1,0 +1,146 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: California
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ca-2027-10-05-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:California: Registration count used for parties in the March 2028 
+ primary (confirm)
+DESCRIPTION:Registration count used for parties in the March 2028 primary 
+ (154th day)\n\nThis date was worked out or is approximate\, so confirm it
+  first.\n\nLaw or source: Elections Code § 5100 (as stated by the Secret
+ ary of State)\nCheck it with the election office before relying on it.\nh
+ ttps://sc-liberty-net.github.io/lp-ballot-access-map/#ca
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ca
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: California: Registration count used for parties in
+  the March 2028 primary
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: California: Registration count used for parties in 
+ the March 2028 primary
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2027-12-10-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:California: Nomination papers for the March 2028 primary (confirm)
+DESCRIPTION:Nomination papers for the March 2028 primary (88th day\; confi
+ rm with the state calendar)\n\nThis date was worked out or is approximate
+ \, so confirm it first.\n\nLaw or source: Secretary of State 2026 guides\
+ , by the same day count\nCheck it with the election office before relying
+  on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ca
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ca
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: California: Nomination papers for the March 2028 p
+ rimary
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: California: Nomination papers for the March 2028 pr
+ imary
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2028-02-22-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280222
+DTEND;VALUE=DATE:20280223
+SUMMARY:California: Last day for primary write-in statements\; they open J
+ an 10\, 2028 (confirm)
+DESCRIPTION:Last day for primary write-in statements (14th day)\; they ope
+ n Jan 10\, 2028\n\nThis date was worked out or is approximate\, so confir
+ m it first.\n\nLaw or source: Elections Code § 8601 period as stated in 
+ the Secretary of State 2026 guide\nCheck it with the election office befo
+ re relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/
+ #ca
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ca
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: California: Last day for primary write-in statemen
+ ts\; they open Jan 10\, 2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: California: Last day for primary write-in statement
+ s\; they open Jan 10\, 2028
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2028-03-07-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280307
+DTEND;VALUE=DATE:20280308
+SUMMARY:California: Primary election
+DESCRIPTION:Primary election\n\nLaw or source: Secretary of State calendar
+ \nCheck it with the election office before relying on it.\nhttps://sc-lib
+ erty-net.github.io/lp-ballot-access-map/#ca
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ca
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: California: Primary election
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: California: Primary election
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2028-07-07-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280707
+DTEND;VALUE=DATE:20280708
+SUMMARY:California: Registration count for new parties in the presidential
+  general election
+DESCRIPTION:Registration count for new parties in the presidential general
+  election\n\nLaw or source: Secretary of State party qualification page\n
+ Check it with the election office before relying on it.\nhttps://sc-liber
+ ty-net.github.io/lp-ballot-access-map/#ca
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ca
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: California: Registration count for new parties in 
+ the presidential general election
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: California: Registration count for new parties in t
+ he presidential general election
+END:VALARM
+END:VEVENT
+END:VCALENDAR

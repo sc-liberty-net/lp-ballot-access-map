@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Maryland
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:md-2028-07-03-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280703
+DTEND;VALUE=DATE:20280704
+SUMMARY:Maryland: Last day for a new-party petition in 2028\; declarations
+  of intent due
+DESCRIPTION:Last day for a new-party petition in 2028\; declarations of in
+ tent due\n\nLaw or source: Md. Election Law 4-102(c)\, 5-703\, 5-703.1\nC
+ heck it with the election office before relying on it.\nhttps://sc-libert
+ y-net.github.io/lp-ballot-access-map/#md
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#md
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Maryland: Last day for a new-party petition in 202
+ 8\; declarations of intent due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Maryland: Last day for a new-party petition in 2028
+ \; declarations of intent due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:md-2028-08-07-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+SUMMARY:Maryland: Nominees' certificates and independent petitions due\, 5
+  p.m.
+DESCRIPTION:Nominees' certificates and independent petitions due\, 5 p.m.\
+ n\nLaw or source: Md. Election Law 5-703\, 5-703.1\nCheck it with the ele
+ ction office before relying on it.\nhttps://sc-liberty-net.github.io/lp-b
+ allot-access-map/#md
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#md
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Maryland: Nominees' certificates and independent p
+ etitions due\, 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Maryland: Nominees' certificates and independent pe
+ titions due\, 5 p.m.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

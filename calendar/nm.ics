@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: New Mexico
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nm-2027-03-15-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:New Mexico: Last day for the Secretary of State to notify parties 
+ that lost status
+DESCRIPTION:Last day for the Secretary of State to notify parties that los
+ t status\n\nLaw or source: NMSA 1978\, 1-7-2(C)\nCheck it with the electi
+ on office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ball
+ ot-access-map/#nm
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nm
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Mexico: Last day for the Secretary of State to
+  notify parties that lost status
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Mexico: Last day for the Secretary of State to 
+ notify parties that lost status
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nm-2027-11-02-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:New Mexico: Regular local election
+DESCRIPTION:Regular local election (nonpartisan)\n\nLaw or source: NMSA 19
+ 78\, 1-22-3\nCheck it with the election office before relying on it.\nhtt
+ ps://sc-liberty-net.github.io/lp-ballot-access-map/#nm
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nm
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Mexico: Regular local election
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Mexico: Regular local election
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nm-2028-06-29-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280629
+DTEND;VALUE=DATE:20280630
+SUMMARY:New Mexico: Party petitions\, nominee petitions and independent pe
+ titions (confirm)
+DESCRIPTION:Party petitions\, nominee petitions and independent petitions 
+ (23rd day after a June 6 primary\, worked out from the rule)\n\nThis date
+  was worked out or is approximate\, so confirm it first.\n\nLaw or source
+ : NMSA 1978\, 1-7-2\, 1-8-2\, 1-8-52\nCheck it with the election office b
+ efore relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-m
+ ap/#nm
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nm
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Mexico: Party petitions\, nominee petitions an
+ d independent petitions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Mexico: Party petitions\, nominee petitions and
+  independent petitions
+END:VALARM
+END:VEVENT
+END:VCALENDAR

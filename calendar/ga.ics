@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Georgia
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ga-2028-06-10-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280610
+DTEND;VALUE=DATE:20280611
+SUMMARY:Georgia: Last day for a political body's convention naming preside
+ ntial electors (confirm)
+DESCRIPTION:Last day for a political body's convention naming presidential
+  electors (150 days before\, by calculation)\n\nThis date was worked out 
+ or is approximate\, so confirm it first.\n\nLaw or source: NASS summary\,
+  2024\nCheck it with the election office before relying on it.\nhttps://s
+ c-liberty-net.github.io/lp-ballot-access-map/#ga
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ga
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Georgia: Last day for a political body's conventio
+ n naming presidential electors
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Georgia: Last day for a political body's convention
+  naming presidential electors
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2028-07-11-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280711
+DTEND;VALUE=DATE:20280712
+SUMMARY:Georgia: Petitions due by noon
+DESCRIPTION:Petitions due by noon (second Tuesday in July)\n\nLaw or sourc
+ e: O.C.G.A. 21-2-132(e)\nCheck it with the election office before relying
+  on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ga
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ga
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Georgia: Petitions due by noon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Georgia: Petitions due by noon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2028-09-05-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280905
+DTEND;VALUE=DATE:20280906
+SUMMARY:Georgia: Last day for write-in notices
+DESCRIPTION:Last day for write-in notices (Tuesday after the first Monday 
+ in September)\n\nLaw or source: O.C.G.A. 21-2-133\nCheck it with the elec
+ tion office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ba
+ llot-access-map/#ga
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ga
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Georgia: Last day for write-in notices
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Georgia: Last day for write-in notices
+END:VALARM
+END:VEVENT
+END:VCALENDAR

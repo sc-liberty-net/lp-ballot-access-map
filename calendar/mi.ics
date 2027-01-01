@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Michigan
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mi-2028-07-20-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280720
+DTEND;VALUE=DATE:20280721
+SUMMARY:Michigan: Independent and new-party petitions due\, 4 p.m. (confir
+ m)
+DESCRIPTION:4 p.m.: independent and new-party petitions (110th day)\n\nThi
+ s date was worked out or is approximate\, so confirm it first.\n\nLaw or 
+ source: MCL 168.590c\; MCL 168.685\nCheck it with the election office bef
+ ore relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map
+ /#mi
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mi
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Michigan: Independent and new-party petitions due\
+ , 4 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Michigan: Independent and new-party petitions due\,
+  4 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mi-2028-08-08-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280808
+DTEND;VALUE=DATE:20280809
+SUMMARY:Michigan: Last day for LP county caucuses and state convention (co
+ nfirm)
+DESCRIPTION:Last day for LP county caucuses and state convention (August p
+ rimary)\n\nThis date was worked out or is approximate\, so confirm it fir
+ st.\n\nLaw or source: MCL 168.686a(1)\nCheck it with the election office 
+ before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-
+ map/#mi
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mi
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Michigan: Last day for LP county caucuses and stat
+ e convention
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Michigan: Last day for LP county caucuses and state
+  convention
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mi-2028-10-27-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20281027
+DTEND;VALUE=DATE:20281028
+SUMMARY:Michigan: Write-in declarations due\, 4 p.m. (confirm)
+DESCRIPTION:4 p.m.: write-in declarations for the November 7\, 2028 electi
+ on (second Friday before)\n\nThis date was worked out or is approximate\,
+  so confirm it first.\n\nLaw or source: MCL 168.737a\nCheck it with the e
+ lection office before relying on it.\nhttps://sc-liberty-net.github.io/lp
+ -ballot-access-map/#mi
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mi
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Michigan: Write-in declarations due\, 4 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Michigan: Write-in declarations due\, 4 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mi-2030-11-05-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20301105
+DTEND;VALUE=DATE:20301106
+SUMMARY:Michigan: Next vote test for party status
+DESCRIPTION:Next vote test for party status\n\nLaw or source: MCL 168.685(
+ 6)\nCheck it with the election office before relying on it.\nhttps://sc-l
+ iberty-net.github.io/lp-ballot-access-map/#mi
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mi
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Michigan: Next vote test for party status
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Michigan: Next vote test for party status
+END:VALARM
+END:VEVENT
+END:VCALENDAR

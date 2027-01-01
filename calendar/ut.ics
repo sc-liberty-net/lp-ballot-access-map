@@ -1,0 +1,160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Utah
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ut-2027-10-04-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:Utah: A 'qualified political party' certifies who may vote for its
+  candidates
+DESCRIPTION:A 'qualified political party' certifies who may vote for its c
+ andidates\n\nLaw or source: Utah Code 20A-9-406(1)\nCheck it with the ele
+ ction office before relying on it.\nhttps://sc-liberty-net.github.io/lp-b
+ allot-access-map/#ut
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ut
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Utah: A 'qualified political party' certifies who 
+ may vote for its candidates
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Utah: A 'qualified political party' certifies who m
+ ay vote for its candidates
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ut-2027-11-30-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Utah: Continuing party's statement that it will take part\; new-pa
+ rty petition (confirm)
+DESCRIPTION:Continuing party's statement that it will take part\; new-part
+ y petition (safe date)\n\nThis date was worked out or is approximate\, so
+  confirm it first.\n\nLaw or source: Utah Code 20A-9-403(2)(b)\, 20A-8-10
+ 3(2)\nCheck it with the election office before relying on it.\nhttps://sc
+ -liberty-net.github.io/lp-ballot-access-map/#ut
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ut
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Utah: Continuing party's statement that it will ta
+ ke part\; new-party petition
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Utah: Continuing party's statement that it will tak
+ e part\; new-party petition
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ut-2028-01-07-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+SUMMARY:Utah: Declarations of candidacy due
+DESCRIPTION:Declarations of candidacy due (window opens January 3)\n\nLaw 
+ or source: Utah Code 20A-9-201.5\nCheck it with the election office befor
+ e relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#
+ ut
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ut
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Utah: Declarations of candidacy due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Utah: Declarations of candidacy due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ut-2028-06-15-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280615
+DTEND;VALUE=DATE:20280616
+SUMMARY:Utah: Unaffiliated petitions due
+DESCRIPTION:Unaffiliated petitions due\n\nLaw or source: Utah Code 20A-9-5
+ 02(5)\nCheck it with the election office before relying on it.\nhttps://s
+ c-liberty-net.github.io/lp-ballot-access-map/#ut
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ut
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Utah: Unaffiliated petitions due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Utah: Unaffiliated petitions due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ut-2028-08-31-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280831
+DTEND;VALUE=DATE:20280901
+SUMMARY:Utah: Party certifies its presidential ticket
+DESCRIPTION:Party certifies its presidential ticket\n\nLaw or source: Utah
+  Code 20A-9-202(4)\nCheck it with the election office before relying on i
+ t.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ut
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ut
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Utah: Party certifies its presidential ticket
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Utah: Party certifies its presidential ticket
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ut-2028-09-01-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280901
+DTEND;VALUE=DATE:20280902
+SUMMARY:Utah: Write-in declarations due
+DESCRIPTION:Write-in declarations due\n\nLaw or source: Utah Code 20A-9-60
+ 1\nCheck it with the election office before relying on it.\nhttps://sc-li
+ berty-net.github.io/lp-ballot-access-map/#ut
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ut
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Utah: Write-in declarations due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Utah: Write-in declarations due
+END:VALARM
+END:VEVENT
+END:VCALENDAR

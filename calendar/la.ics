@@ -1,0 +1,280 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Louisiana
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:la-2026-12-28-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Louisiana: Petitions to registrars for the February 6 special legi
+ slative elections
+DESCRIPTION:Petitions to registrars for the February 6 special legislative
+  elections (or pay the fee in January)\n\nLaw or source: 2027 Elections C
+ alendar\nCheck it with the election office before relying on it.\nhttps:/
+ /sc-liberty-net.github.io/lp-ballot-access-map/#la
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#la
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Louisiana: Petitions to registrars for the Februar
+ y 6 special legislative elections
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Louisiana: Petitions to registrars for the February
+  6 special legislative elections
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2027-01-05-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270108
+SUMMARY:Louisiana: Qualifying January 5-7 for special legislative election
+ s: Senate 22\; House 22\, 61\, 77\, 94\, 99\, 103
+DESCRIPTION:Qualifying January 5-7 for special legislative elections: Sena
+ te 22\; House 22\, 61\, 77\, 94\, 99\, 103\n\nLaw or source: 2027 Electio
+ ns Calendar\nCheck it with the election office before relying on it.\nhtt
+ ps://sc-liberty-net.github.io/lp-ballot-access-map/#la
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#la
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Louisiana: Qualifying January 5-7 for special legi
+ slative elections: Senate 22\; House 22\, 61\, 77\, 94\, 99\, 103
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Louisiana: Qualifying January 5-7 for special legis
+ lative elections: Senate 22\; House 22\, 61\, 77\, 94\, 99\, 103
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2027-01-13-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270116
+SUMMARY:Louisiana: Qualifying January 13-15 for the state education board\
+ ; petitions were due December 16\, 2026
+DESCRIPTION:Qualifying January 13-15 for the state education board\; petit
+ ions were due December 16\, 2026\n\nLaw or source: 2027 Elections Calenda
+ r\; La. R.S. 18:410.8\nCheck it with the election office before relying o
+ n it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#la
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#la
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Louisiana: Qualifying January 13-15 for the state 
+ education board\; petitions were due December 16\, 2026
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Louisiana: Qualifying January 13-15 for the state e
+ ducation board\; petitions were due December 16\, 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2027-05-05-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Louisiana: Recognition must be in place\, 90 days before August qu
+ alifying (confirm)
+DESCRIPTION:Recognition must be in place\, 90 days before August qualifyin
+ g\n\nThis date was worked out or is approximate\, so confirm it first.\n\
+ nLaw or source: La. R.S. 18:441(B)(1)\nCheck it with the election office 
+ before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-
+ map/#la
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#la
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Louisiana: Recognition must be in place\, 90 days 
+ before August qualifying
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Louisiana: Recognition must be in place\, 90 days b
+ efore August qualifying
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2027-07-06-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Louisiana: Petitions to registrars for the October 9 primary\; sig
+ ning opens April 5
+DESCRIPTION:Petitions to registrars for the October 9 primary\; signing op
+ ens April 5\n\nLaw or source: 2027 Elections Calendar\nCheck it with the 
+ election office before relying on it.\nhttps://sc-liberty-net.github.io/l
+ p-ballot-access-map/#la
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#la
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Louisiana: Petitions to registrars for the October
+  9 primary\; signing opens April 5
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Louisiana: Petitions to registrars for the October 
+ 9 primary\; signing opens April 5
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2027-08-03-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270806
+SUMMARY:Louisiana: Qualifying August 3-5 for governor\, statewide and legi
+ slature
+DESCRIPTION:Qualifying August 3-5 for governor\, statewide and legislature
+ \n\nLaw or source: 2027 Elections Calendar\nCheck it with the election of
+ fice before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-ac
+ cess-map/#la
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#la
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Louisiana: Qualifying August 3-5 for governor\, st
+ atewide and legislature
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Louisiana: Qualifying August 3-5 for governor\, sta
+ tewide and legislature
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2027-10-09-6@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Louisiana: All-party primary for governor and state offices
+DESCRIPTION:All-party primary for governor and state offices\n\nLaw or sou
+ rce: 2027 Elections Calendar\nCheck it with the election office before re
+ lying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#la
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#la
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Louisiana: All-party primary for governor and stat
+ e offices
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Louisiana: All-party primary for governor and state
+  offices
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2027-11-20-7@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Louisiana: General election for governor and state offices
+DESCRIPTION:General election for governor and state offices\n\nLaw or sour
+ ce: 2027 Elections Calendar\nCheck it with the election office before rel
+ ying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#la
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#la
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Louisiana: General election for governor and state
+  offices
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Louisiana: General election for governor and state 
+ offices
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2027-12-15-8@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Louisiana: Qualifying opens for the 2028 party primaries\, and pet
+ itions for Congress are due in the same period (confirm)
+DESCRIPTION:Qualifying opens for the 2028 party primaries\, and petitions 
+ for Congress are due in the same period\n\nThis date was worked out or is
+  approximate\, so confirm it first.\n\nLaw or source: La. R.S. 18:467\, 1
+ 8:410.8\nCheck it with the election office before relying on it.\nhttps:/
+ /sc-liberty-net.github.io/lp-ballot-access-map/#la
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#la
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Louisiana: Qualifying opens for the 2028 party pri
+ maries\, and petitions for Congress are due in the same period
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Louisiana: Qualifying opens for the 2028 party prim
+ aries\, and petitions for Congress are due in the same period
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2028-08-15-9@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
+SUMMARY:Louisiana: LP certifies presidential electors\, 4:30 p.m. (confirm
+ )
+DESCRIPTION:LP certifies presidential electors\, 4:30 p.m.\n\nThis date wa
+ s worked out or is approximate\, so confirm it first.\n\nLaw or source: L
+ a. R.S. 18:1253\nCheck it with the election office before relying on it.\
+ nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#la
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#la
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Louisiana: LP certifies presidential electors\, 4:
+ 30 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Louisiana: LP certifies presidential electors\, 4:3
+ 0 p.m.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

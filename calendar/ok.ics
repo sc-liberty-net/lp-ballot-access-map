@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Oklahoma
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ok-2027-10-05-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Oklahoma: About the last day to be registered Libertarian to file 
+ in April 2028 (confirm)
+DESCRIPTION:Approximate last day to be registered Libertarian (or independ
+ ent) in order to file in April 2028. Six months before April 5\, 2028\; c
+ onfirm the exact day with the Election Board.\n\nThis date was worked out
+  or is approximate\, so confirm it first.\n\nLaw or source: 26 O.S. 5-105
+ \, 5-110\nCheck it with the election office before relying on it.\nhttps:
+ //sc-liberty-net.github.io/lp-ballot-access-map/#ok
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ok
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Oklahoma: About the last day to be registered Libe
+ rtarian to file in April 2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Oklahoma: About the last day to be registered Liber
+ tarian to file in April 2028
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ok-2027-11-30-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Oklahoma: End of the window to tell the state that independents ma
+ y vote in the party's primaries
+DESCRIPTION:End of the window to tell the state that independents may vote
+  in the party's primaries\n\nLaw or source: 26 O.S. 1-104(B)\nCheck it wi
+ th the election office before relying on it.\nhttps://sc-liberty-net.gith
+ ub.io/lp-ballot-access-map/#ok
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ok
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Oklahoma: End of the window to tell the state that
+  independents may vote in the party's primaries
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Oklahoma: End of the window to tell the state that 
+ independents may vote in the party's primaries
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ok-2028-04-05-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280405
+DTEND;VALUE=DATE:20280408
+SUMMARY:Oklahoma: Candidate filing opens for three days
+DESCRIPTION:Candidate filing opens for three days\n\nLaw or source: 26 O.S
+ . 5-110\nCheck it with the election office before relying on it.\nhttps:/
+ /sc-liberty-net.github.io/lp-ballot-access-map/#ok
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ok
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Oklahoma: Candidate filing opens for three days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Oklahoma: Candidate filing opens for three days
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ok-2028-07-15-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280715
+DTEND;VALUE=DATE:20280716
+SUMMARY:Oklahoma: Presidential electors certified\; independent presidenti
+ al filing due
+DESCRIPTION:Presidential electors certified\; independent presidential fil
+ ing due\n\nLaw or source: 26 O.S. 10-101\, 10-101.1\nCheck it with the el
+ ection office before relying on it.\nhttps://sc-liberty-net.github.io/lp-
+ ballot-access-map/#ok
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ok
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Oklahoma: Presidential electors certified\; indepe
+ ndent presidential filing due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Oklahoma: Presidential electors certified\; indepen
+ dent presidential filing due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ok-2028-08-24-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280824
+DTEND;VALUE=DATE:20280825
+SUMMARY:Oklahoma: Presidential nominees certified
+DESCRIPTION:Presidential nominees certified (75 days before the November 7
+  election)\n\nLaw or source: 26 O.S. 10-101\nCheck it with the election o
+ ffice before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-a
+ ccess-map/#ok
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ok
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Oklahoma: Presidential nominees certified
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Oklahoma: Presidential nominees certified
+END:VALARM
+END:VEVENT
+END:VCALENDAR

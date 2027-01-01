@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Maine
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:me-2027-12-31-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Maine: File the form that lets unenrolled voters sign Libertarian 
+ primary petitions
+DESCRIPTION:File the form that lets unenrolled voters sign Libertarian pri
+ mary petitions\n\nLaw or source: 21-A M.R.S. sec. 335(2)\nCheck it with t
+ he election office before relying on it.\nhttps://sc-liberty-net.github.i
+ o/lp-ballot-access-map/#me
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#me
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Maine: File the form that lets unenrolled voters s
+ ign Libertarian primary petitions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Maine: File the form that lets unenrolled voters si
+ gn Libertarian primary petitions
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-12-31-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Maine: Last day to change party in time to be a primary candidate 
+ in 2028
+DESCRIPTION:Last day to change party in time to be a primary candidate in 
+ 2028\n\nLaw or source: 21-A M.R.S. sec. 144\nCheck it with the election o
+ ffice before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-a
+ ccess-map/#me
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#me
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Maine: Last day to change party in time to be a pr
+ imary candidate in 2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Maine: Last day to change party in time to be a pri
+ mary candidate in 2028
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-01-01-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Maine: First day to sign primary and independent petitions
+DESCRIPTION:First day to sign primary and independent petitions\n\nLaw or 
+ source: 21-A M.R.S. secs. 335\, 354\nCheck it with the election office be
+ fore relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-ma
+ p/#me
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#me
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Maine: First day to sign primary and independent p
+ etitions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Maine: First day to sign primary and independent pe
+ titions
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-03-15-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280315
+DTEND;VALUE=DATE:20280316
+SUMMARY:Maine: Primary petitions due by 5 p.m.
+DESCRIPTION:Primary petitions due by 5 p.m.\n\nLaw or source: 21-A M.R.S. 
+ sec. 335\nCheck it with the election office before relying on it.\nhttps:
+ //sc-liberty-net.github.io/lp-ballot-access-map/#me
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#me
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Maine: Primary petitions due by 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Maine: Primary petitions due by 5 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-03-20-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280320
+DTEND;VALUE=DATE:20280321
+SUMMARY:Maine: Party certifies its municipal caucuses
+DESCRIPTION:Party certifies its municipal caucuses\n\nLaw or source: 21-A 
+ M.R.S. sec. 301\nCheck it with the election office before relying on it.\
+ nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#me
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#me
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Maine: Party certifies its municipal caucuses
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Maine: Party certifies its municipal caucuses
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-06-01-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280601
+DTEND;VALUE=DATE:20280602
+SUMMARY:Maine: Independent petitions due at the Secretary of State
+DESCRIPTION:Independent petitions due at the Secretary of State (registrar
+ s by May 25)\n\nLaw or source: 21-A M.R.S. sec. 354\nCheck it with the el
+ ection office before relying on it.\nhttps://sc-liberty-net.github.io/lp-
+ ballot-access-map/#me
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#me
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Maine: Independent petitions due at the Secretary 
+ of State
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Maine: Independent petitions due at the Secretary o
+ f State
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-11-07-6@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20281107
+DTEND;VALUE=DATE:20281108
+SUMMARY:Maine: Enrollment must stand at 5\,000 or more
+DESCRIPTION:Enrollment must stand at 5\,000 or more\n\nLaw or source: 21-A
+  M.R.S. sec. 301(1)\nCheck it with the election office before relying on 
+ it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#me
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#me
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Maine: Enrollment must stand at 5\,000 or more
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Maine: Enrollment must stand at 5\,000 or more
+END:VALARM
+END:VEVENT
+END:VCALENDAR

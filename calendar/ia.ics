@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Iowa
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ia-2028-06-06-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280606
+DTEND;VALUE=DATE:20280607
+SUMMARY:Iowa: Petitions\, convention certificates\, affidavits\, and the p
+ arty officer list due
+DESCRIPTION:Petitions\, convention certificates\, affidavits and the party
+  officer list due\, 5 p.m.\n\nLaw or source: Iowa Code 44.4(1)\; 44.17(2)
+ \nCheck it with the election office before relying on it.\nhttps://sc-lib
+ erty-net.github.io/lp-ballot-access-map/#ia
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ia
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Iowa: Petitions\, convention certificates\, affida
+ vits\, and the party officer list due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Iowa: Petitions\, convention certificates\, affidav
+ its\, and the party officer list due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ia-2028-08-23-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280823
+DTEND;VALUE=DATE:20280824
+SUMMARY:Iowa: Last day to fill a vacancy filed with the state
+DESCRIPTION:Last day to fill a vacancy filed with the state (76 days befor
+ e)\n\nLaw or source: Iowa Code 44.11\nCheck it with the election office b
+ efore relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-m
+ ap/#ia
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ia
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Iowa: Last day to fill a vacancy filed with the st
+ ate
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Iowa: Last day to fill a vacancy filed with the sta
+ te
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ia-2028-08-25-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280825
+DTEND;VALUE=DATE:20280826
+SUMMARY:Iowa: Last day for a presidential substitution
+DESCRIPTION:Last day for a presidential substitution (74 days before)\n\nL
+ aw or source: Iowa Code 54.5(4)\nCheck it with the election office before
+  relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#i
+ a
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ia
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Iowa: Last day for a presidential substitution
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Iowa: Last day for a presidential substitution
+END:VALARM
+END:VEVENT
+END:VCALENDAR

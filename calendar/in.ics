@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Indiana
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:in-2027-01-06-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Indiana: First day to submit petitions for the 2027 city and town 
+ elections (confirm)
+DESCRIPTION:First day to submit petitions for the 2027 city and town elect
+ ions (118 days before a May 4\, 2027 primary)\n\nThis date was worked out
+  or is approximate\, so confirm it first.\n\nLaw or source: IC 3-8-6-10\;
+  IC 3-8-2-4\nCheck it with the election office before relying on it.\nhtt
+ ps://sc-liberty-net.github.io/lp-ballot-access-map/#in
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#in
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Indiana: First day to submit petitions for the 202
+ 7 city and town elections
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Indiana: First day to submit petitions for the 2027
+  city and town elections
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2027-06-30-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Indiana: Petitions for 2027 city and town offices due at noon
+DESCRIPTION:Noon: last moment to submit petitions for 2027 city and town o
+ ffices\n\nLaw or source: IC 3-8-6-10\nCheck it with the election office b
+ efore relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-m
+ ap/#in
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#in
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Indiana: Petitions for 2027 city and town offices 
+ due at noon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Indiana: Petitions for 2027 city and town offices d
+ ue at noon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2027-07-15-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Indiana: Certified petition must be on file by noon
+DESCRIPTION:Noon: certified petition must be on file\n\nLaw or source: IC 
+ 3-8-6-10\nCheck it with the election office before relying on it.\nhttps:
+ //sc-liberty-net.github.io/lp-ballot-access-map/#in
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#in
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Indiana: Certified petition must be on file by noo
+ n
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Indiana: Certified petition must be on file by noon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2028-06-30-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280630
+DTEND;VALUE=DATE:20280701
+SUMMARY:Indiana: Petitions due at noon for president\, governor\, Congress
+ \, legislature\, county\, and township offices
+DESCRIPTION:Noon: petitions for president\, governor\, Congress\, legislat
+ ure\, county and township offices\n\nLaw or source: IC 3-8-6-10\nCheck it
+  with the election office before relying on it.\nhttps://sc-liberty-net.g
+ ithub.io/lp-ballot-access-map/#in
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#in
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Indiana: Petitions due at noon for president\, gov
+ ernor\, Congress\, legislature\, county\, and township offices
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Indiana: Petitions due at noon for president\, gove
+ rnor\, Congress\, legislature\, county\, and township offices
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2030-06-30-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20300630
+DTEND;VALUE=DATE:20300701
+SUMMARY:Indiana: Petition due at noon for a 2030 Secretary of State candid
+ ate
+DESCRIPTION:Noon: petition for a 2030 Secretary of State candidate\, the r
+ ace that can restore status\n\nLaw or source: IC 3-8-6-10\; IC 3-8-4-1\nC
+ heck it with the election office before relying on it.\nhttps://sc-libert
+ y-net.github.io/lp-ballot-access-map/#in
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#in
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Indiana: Petition due at noon for a 2030 Secretary
+  of State candidate
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Indiana: Petition due at noon for a 2030 Secretary 
+ of State candidate
+END:VALARM
+END:VEVENT
+END:VCALENDAR

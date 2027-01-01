@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Pennsylvania
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pa-2027-08-02-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Pennsylvania: Nomination papers due for the November 2027 municipa
+ l election (confirm)
+DESCRIPTION:Nomination papers due for the November 2027 municipal election
+  (August 1 is a Sunday\; confirm with the Department of State)\n\nThis da
+ te was worked out or is approximate\, so confirm it first.\n\nLaw or sour
+ ce: Feb. 1\, 2018 order\nCheck it with the election office before relying
+  on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#pa
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#pa
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Pennsylvania: Nomination papers due for the Novemb
+ er 2027 municipal election
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Pennsylvania: Nomination papers due for the Novembe
+ r 2027 municipal election
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pa-2028-08-01-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:Pennsylvania: Nomination papers due for president\, U.S
+DESCRIPTION:Nomination papers due for president\, U.S. Senate\, U.S. House
+ \, state row offices and legislature\n\nLaw or source: Feb. 1\, 2018 orde
+ r\nCheck it with the election office before relying on it.\nhttps://sc-li
+ berty-net.github.io/lp-ballot-access-map/#pa
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#pa
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Pennsylvania: Nomination papers due for president\
+ , U.S
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Pennsylvania: Nomination papers due for president\,
+  U.S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pa-2028-11-07-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20281107
+DTEND;VALUE=DATE:20281108
+SUMMARY:Pennsylvania: Next measurement of the 2% party test
+DESCRIPTION:Next measurement of the 2% party test\n\nLaw or source: Electi
+ on Code sec. 801(a)\nCheck it with the election office before relying on 
+ it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#pa
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#pa
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Pennsylvania: Next measurement of the 2% party tes
+ t
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Pennsylvania: Next measurement of the 2% party test
+END:VALARM
+END:VEVENT
+END:VCALENDAR

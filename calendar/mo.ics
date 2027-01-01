@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Missouri
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mo-2028-02-29-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280229
+DTEND;VALUE=DATE:20280301
+SUMMARY:Missouri: Primary filing opens\, 8 a.m
+DESCRIPTION:Primary filing opens\, 8 a.m.\n\nLaw or source: Mo. Rev. Stat.
+  115.349(2)\nCheck it with the election office before relying on it.\nhtt
+ ps://sc-liberty-net.github.io/lp-ballot-access-map/#mo
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mo
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Missouri: Primary filing opens\, 8 a.m
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Missouri: Primary filing opens\, 8 a.m
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mo-2028-03-28-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280328
+DTEND;VALUE=DATE:20280329
+SUMMARY:Missouri: Primary filing closes\, 5 p.m.
+DESCRIPTION:Primary filing closes\, 5 p.m.\n\nLaw or source: Mo. Rev. Stat
+ . 115.349(1)\nCheck it with the election office before relying on it.\nht
+ tps://sc-liberty-net.github.io/lp-ballot-access-map/#mo
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mo
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Missouri: Primary filing closes\, 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Missouri: Primary filing closes\, 5 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mo-2028-07-31-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280731
+DTEND;VALUE=DATE:20280801
+SUMMARY:Missouri: New party and independent petitions due\, 5 p.m.
+DESCRIPTION:New party and independent petitions due\, 5 p.m.\n\nLaw or sou
+ rce: Mo. Rev. Stat. 115.329(1)\nCheck it with the election office before 
+ relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#mo
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mo
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Missouri: New party and independent petitions due\
+ , 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Missouri: New party and independent petitions due\,
+  5 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mo-2028-10-27-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20281027
+DTEND;VALUE=DATE:20281028
+SUMMARY:Missouri: Write-in declarations due\, 5 p.m.
+DESCRIPTION:Write-in declarations due\, 5 p.m.\n\nLaw or source: Mo. Rev. 
+ Stat. 115.453(4)\nCheck it with the election office before relying on it.
+ \nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#mo
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mo
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Missouri: Write-in declarations due\, 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Missouri: Write-in declarations due\, 5 p.m.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

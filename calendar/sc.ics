@@ -1,0 +1,261 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: South Carolina
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sc-2027-04-01-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:South Carolina: Cities over 39\,000 with partisan elections must a
+ dopt a nonpartisan method
+DESCRIPTION:Cities over 39\,000 with partisan elections must adopt a nonpa
+ rtisan method\n\nLaw or source: S.C. Code 5-15-60\nCheck it with the elec
+ tion office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ba
+ llot-access-map/#sc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: South Carolina: Cities over 39\,000 with partisan 
+ elections must adopt a nonpartisan method
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: South Carolina: Cities over 39\,000 with partisan e
+ lections must adopt a nonpartisan method
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-04-06-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:South Carolina: April municipal election date
+DESCRIPTION:April municipal election date (towns that vote in April)\n\nLa
+ w or source: S.C. Code 5-15-50 and 5-15-45\nCheck it with the election of
+ fice before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-ac
+ cess-map/#sc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: South Carolina: April municipal election date
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: South Carolina: April municipal election date
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-11-02-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:South Carolina: November municipal election date
+DESCRIPTION:November municipal election date\n\nLaw or source: S.C. Code 5
+ -15-50 and 5-15-45\nCheck it with the election office before relying on i
+ t.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: South Carolina: November municipal election date
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: South Carolina: November municipal election date
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-12-01-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:South Carolina: Last day for the party to tell the Election Commis
+ sion it will charge its own certification fee
+DESCRIPTION:Last day for the party to tell the Election Commission it will
+  charge its own certification fee\n\nLaw or source: S.C. Code 7-11-15(C)\
+ nCheck it with the election office before relying on it.\nhttps://sc-libe
+ rty-net.github.io/lp-ballot-access-map/#sc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: South Carolina: Last day for the party to tell the
+  Election Commission it will charge its own certification fee
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: South Carolina: Last day for the party to tell the 
+ Election Commission it will charge its own certification fee
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2028-03-16-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280316
+DTEND;VALUE=DATE:20280317
+SUMMARY:South Carolina: Candidate filing opens at noon
+DESCRIPTION:Candidate filing opens at noon\n\nLaw or source: S.C. Code 7-1
+ 1-15\nCheck it with the election office before relying on it.\nhttps://sc
+ -liberty-net.github.io/lp-ballot-access-map/#sc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: South Carolina: Candidate filing opens at noon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: South Carolina: Candidate filing opens at noon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2028-03-27-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280327
+DTEND;VALUE=DATE:20280328
+SUMMARY:South Carolina: Candidate filing closes at noon (confirm)
+DESCRIPTION:Candidate filing closes at noon (March 25 is a Saturday\, so i
+ t moves to Monday\; by calculation)\n\nThis date was worked out or is app
+ roximate\, so confirm it first.\n\nLaw or source: S.C. Code 7-11-15\nChec
+ k it with the election office before relying on it.\nhttps://sc-liberty-n
+ et.github.io/lp-ballot-access-map/#sc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: South Carolina: Candidate filing closes at noon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: South Carolina: Candidate filing closes at noon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2028-03-31-6@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280331
+DTEND;VALUE=DATE:20280401
+SUMMARY:South Carolina: End of the 12-month window for county conventions
+DESCRIPTION:End of the 12-month window for county conventions\n\nLaw or so
+ urce: S.C. Code 7-9-70\nCheck it with the election office before relying 
+ on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: South Carolina: End of the 12-month window for cou
+ nty conventions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: South Carolina: End of the 12-month window for coun
+ ty conventions
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2028-05-15-7@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280515
+DTEND;VALUE=DATE:20280516
+SUMMARY:South Carolina: End of the window for the state convention
+DESCRIPTION:End of the window for the state convention\n\nLaw or source: S
+ .C. Code 7-9-100\nCheck it with the election office before relying on it.
+ \nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: South Carolina: End of the window for the state co
+ nvention
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: South Carolina: End of the window for the state con
+ vention
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2028-08-15-8@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
+SUMMARY:South Carolina: Party certifies its nominees by noon
+DESCRIPTION:Party certifies its nominees by noon\n\nLaw or source: S.C. Co
+ de 7-13-350\nCheck it with the election office before relying on it.\nhtt
+ ps://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: South Carolina: Party certifies its nominees by no
+ on
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: South Carolina: Party certifies its nominees by noo
+ n
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2028-09-05-9@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280905
+DTEND;VALUE=DATE:20280906
+SUMMARY:South Carolina: Party certifies its presidential ticket by noon
+DESCRIPTION:Party certifies its presidential ticket by noon\n\nLaw or sour
+ ce: S.C. Code 7-13-350(B)\nCheck it with the election office before relyi
+ ng on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#sc
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: South Carolina: Party certifies its presidential t
+ icket by noon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: South Carolina: Party certifies its presidential ti
+ cket by noon
+END:VALARM
+END:VEVENT
+END:VCALENDAR

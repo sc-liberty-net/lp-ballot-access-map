@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Connecticut
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ct-2027-07-28-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Connecticut: Petitions for November 2027 town elections due to the
+  Secretary of the State\, 4 p.m. (confirm)
+DESCRIPTION:Petitions for November 2027 town elections due to the Secretar
+ y of the State\, 4 p.m.\n\nThis date was worked out or is approximate\, s
+ o confirm it first.\n\nLaw or source: 9-453i(a)\nCheck it with the electi
+ on office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ball
+ ot-access-map/#ct
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ct
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Connecticut: Petitions for November 2027 town elec
+ tions due to the Secretary of the State\, 4 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Connecticut: Petitions for November 2027 town elect
+ ions due to the Secretary of the State\, 4 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-2027-08-04-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Connecticut: Town election petitions due\, if filed with the town 
+ clerk (confirm)
+DESCRIPTION:Town election petitions due\, if filed with the town clerk\n\n
+ This date was worked out or is approximate\, so confirm it first.\n\nLaw 
+ or source: 9-453i(a)\nCheck it with the election office before relying on
+  it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ct
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ct
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Connecticut: Town election petitions due\, if file
+ d with the town clerk
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Connecticut: Town election petitions due\, if filed
+  with the town clerk
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-2027-09-01-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Connecticut: Minor party nominations certified for 2027 (confirm)
+DESCRIPTION:Minor party nominations certified for 2027\n\nThis date was wo
+ rked out or is approximate\, so confirm it first.\n\nLaw or source: 9-452
+ \nCheck it with the election office before relying on it.\nhttps://sc-lib
+ erty-net.github.io/lp-ballot-access-map/#ct
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ct
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Connecticut: Minor party nominations certified for
+  2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Connecticut: Minor party nominations certified for 
+ 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-2028-08-02-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280802
+DTEND;VALUE=DATE:20280803
+SUMMARY:Connecticut: 2028 petitions due to the Secretary of the State (con
+ firm)
+DESCRIPTION:2028 petitions due to the Secretary of the State (town clerk: 
+ August 9)\n\nThis date was worked out or is approximate\, so confirm it f
+ irst.\n\nLaw or source: 9-453i(a)\nCheck it with the election office befo
+ re relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/
+ #ct
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ct
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Connecticut: 2028 petitions due to the Secretary o
+ f the State
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Connecticut: 2028 petitions due to the Secretary of
+  the State
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-2028-09-06-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280906
+DTEND;VALUE=DATE:20280907
+SUMMARY:Connecticut: Minor party nominations certified for 2028 (confirm)
+DESCRIPTION:Minor party nominations certified for 2028\n\nThis date was wo
+ rked out or is approximate\, so confirm it first.\n\nLaw or source: 9-452
+ \nCheck it with the election office before relying on it.\nhttps://sc-lib
+ erty-net.github.io/lp-ballot-access-map/#ct
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ct
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Connecticut: Minor party nominations certified for
+  2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Connecticut: Minor party nominations certified for 
+ 2028
+END:VALARM
+END:VEVENT
+END:VCALENDAR

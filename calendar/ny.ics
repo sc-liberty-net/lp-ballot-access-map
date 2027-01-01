@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: New York
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ny-2027-05-25-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:New York: Last day for independent petitions for the November 2027
+  local elections (confirm)
+DESCRIPTION:Last day for independent petitions for the November 2027 local
+  elections (window opens May 18)\n\nThis date was worked out or is approx
+ imate\, so confirm it first.\n\nLaw or source: 6-158(9)\nCheck it with th
+ e election office before relying on it.\nhttps://sc-liberty-net.github.io
+ /lp-ballot-access-map/#ny
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ny
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New York: Last day for independent petitions for t
+ he November 2027 local elections
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New York: Last day for independent petitions for th
+ e November 2027 local elections
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ny-2028-04-18-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280418
+DTEND;VALUE=DATE:20280419
+SUMMARY:New York: First day signatures can count for the 2028 general elec
+ tion (confirm)
+DESCRIPTION:First day signatures can count for the 2028 general election\n
+ \nThis date was worked out or is approximate\, so confirm it first.\n\nLa
+ w or source: 6-138\nCheck it with the election office before relying on i
+ t.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ny
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ny
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New York: First day signatures can count for the 2
+ 028 general election
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New York: First day signatures can count for the 20
+ 28 general election
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ny-2028-05-30-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280530
+DTEND;VALUE=DATE:20280531
+SUMMARY:New York: Independent petitions due for president\, U.S (confirm)
+DESCRIPTION:Independent petitions due for president\, U.S. House and legis
+ lature (window opens May 23)\n\nThis date was worked out or is approximat
+ e\, so confirm it first.\n\nLaw or source: 6-158(9)\nCheck it with the el
+ ection office before relying on it.\nhttps://sc-liberty-net.github.io/lp-
+ ballot-access-map/#ny
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ny
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New York: Independent petitions due for president\
+ , U.S
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New York: Independent petitions due for president\,
+  U.S
+END:VALARM
+END:VEVENT
+END:VCALENDAR

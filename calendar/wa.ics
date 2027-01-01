@@ -1,0 +1,163 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Washington
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wa-2027-05-03-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270508
+SUMMARY:Washington: Filing week opens for 2027 local offices\; it closes M
+ ay 7\, 2027
+DESCRIPTION:Filing week opens for 2027 local offices\; it closes May 7\, 2
+ 027\n\nLaw or source: Secretary of State candidate FAQ\; RCW 29A.24.050\n
+ Check it with the election office before relying on it.\nhttps://sc-liber
+ ty-net.github.io/lp-ballot-access-map/#wa
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wa
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Washington: Filing week opens for 2027 local offic
+ es\; it closes May 7\, 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Washington: Filing week opens for 2027 local office
+ s\; it closes May 7\, 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-2027-07-15-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Washington: Last day to file as a write-in for the August 2027 pri
+ mary without a fee
+DESCRIPTION:Last day to file as a write-in for the August 2027 primary wit
+ hout a fee\n\nLaw or source: Secretary of State candidate FAQ\nCheck it w
+ ith the election office before relying on it.\nhttps://sc-liberty-net.git
+ hub.io/lp-ballot-access-map/#wa
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wa
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Washington: Last day to file as a write-in for the
+  August 2027 primary without a fee
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Washington: Last day to file as a write-in for the 
+ August 2027 primary without a fee
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-2028-05-05-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Washington: Candidate filing closes
+DESCRIPTION:Candidate filing closes (opens May 1\, 2028)\n\nLaw or source:
+  RCW 29A.24.050\nCheck it with the election office before relying on it.\
+ nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#wa
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wa
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Washington: Candidate filing closes
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Washington: Candidate filing closes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-2028-07-22-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280722
+DTEND;VALUE=DATE:20280723
+SUMMARY:Washington: Last day for presidential nominating conventions
+DESCRIPTION:Last day for presidential nominating conventions (from May 6\,
+  2028)\n\nLaw or source: RCW 29A.56.610\nCheck it with the election offic
+ e before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-acces
+ s-map/#wa
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wa
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Washington: Last day for presidential nominating c
+ onventions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Washington: Last day for presidential nominating co
+ nventions
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-2028-08-01-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:Washington: Primary election
+DESCRIPTION:Primary election\n\nLaw or source: RCW 29A.04.311\nCheck it wi
+ th the election office before relying on it.\nhttps://sc-liberty-net.gith
+ ub.io/lp-ballot-access-map/#wa
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wa
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Washington: Primary election
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Washington: Primary election
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-2028-08-04-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280804
+DTEND;VALUE=DATE:20280805
+SUMMARY:Washington: Presidential certificate and signatures due
+DESCRIPTION:Presidential certificate and signatures due\n\nLaw or source: 
+ RCW 29A.56.640\nCheck it with the election office before relying on it.\n
+ https://sc-liberty-net.github.io/lp-ballot-access-map/#wa
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#wa
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Washington: Presidential certificate and signature
+ s due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Washington: Presidential certificate and signatures
+  due
+END:VALARM
+END:VEVENT
+END:VCALENDAR

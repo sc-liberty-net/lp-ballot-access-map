@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Oregon
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:or-2028-08-09-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280809
+DTEND;VALUE=DATE:20280810
+SUMMARY:Oregon: Registration test for keeping minor party status
+DESCRIPTION:90th day before the general election: registration test for ke
+ eping minor party status\n\nLaw or source: ORS 248.008(4)\, (5)\nCheck it
+  with the election office before relying on it.\nhttps://sc-liberty-net.g
+ ithub.io/lp-ballot-access-map/#or
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#or
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Oregon: Registration test for keeping minor party 
+ status
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Oregon: Registration test for keeping minor party s
+ tatus
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:or-2028-08-29-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280829
+DTEND;VALUE=DATE:20280830
+SUMMARY:Oregon: Certificates of nomination due from minor parties and inde
+ pendents
+DESCRIPTION:Certificates of nomination due from minor parties and independ
+ ents (70th day)\n\nLaw or source: ORS 249.722\nCheck it with the election
+  office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot
+ -access-map/#or
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#or
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Oregon: Certificates of nomination due from minor 
+ parties and independents
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Oregon: Certificates of nomination due from minor p
+ arties and independents
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:or-2028-09-07-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280907
+DTEND;VALUE=DATE:20280908
+SUMMARY:Oregon: Cross-nominated candidates choose the party names to print
+DESCRIPTION:Cross-nominated candidates choose the party names to print (61
+ st day)\n\nLaw or source: ORS 254.135(3)(b)\nCheck it with the election o
+ ffice before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-a
+ ccess-map/#or
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#or
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Oregon: Cross-nominated candidates choose the part
+ y names to print
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Oregon: Cross-nominated candidates choose the party
+  names to print
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Alabama
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:al-2028-03-07-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280307
+DTEND;VALUE=DATE:20280308
+SUMMARY:Alabama: Party and independent petitions and party nominees due (c
+ onfirm)
+DESCRIPTION:Party petition\, party nominees and independent petitions\, 5 
+ p.m. for the last two\n\nThis date was worked out or is approximate\, so 
+ confirm it first.\n\nLaw or source: Ala. Code ss. 17-6-22\, 17-9-3\, 17-1
+ 3-3(b)\nCheck it with the election office before relying on it.\nhttps://
+ sc-liberty-net.github.io/lp-ballot-access-map/#al
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#al
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Alabama: Party and independent petitions and party
+  nominees due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Alabama: Party and independent petitions and party 
+ nominees due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:al-2028-08-25-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280825
+DTEND;VALUE=DATE:20280826
+SUMMARY:Alabama: Presidential petition of 5\,000\, 74 days before November
+  7\, 2028 (confirm)
+DESCRIPTION:Presidential petition of 5\,000\, 74 days before November 7\, 
+ 2028\n\nThis date was worked out or is approximate\, so confirm it first.
+ \n\nLaw or source: Ala. Code s. 17-14-31\nCheck it with the election offi
+ ce before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-acce
+ ss-map/#al
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#al
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Alabama: Presidential petition of 5\,000\, 74 days
+  before November 7\, 2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Alabama: Presidential petition of 5\,000\, 74 days 
+ before November 7\, 2028
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,196 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: New Hampshire
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nh-2028-01-01-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Hampshire: First day nomination papers for 2028 can be signed 
+ and dated
+DESCRIPTION:First day nomination papers for 2028 can be signed and dated\n
+ \nLaw or source: RSA 655:40\; 655:40-a\nCheck it with the election office
+  before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access
+ -map/#nh
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nh
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Hampshire: First day nomination papers for 202
+ 8 can be signed and dated
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Hampshire: First day nomination papers for 2028
+  can be signed and dated
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-2028-02-29-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280229
+DTEND;VALUE=DATE:20280301
+SUMMARY:New Hampshire: Last checklist session to change party before filin
+ g opens
+DESCRIPTION:Last checklist session to change party before filing opens\n\n
+ Law or source: RSA 654:32\nCheck it with the election office before relyi
+ ng on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#nh
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nh
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Hampshire: Last checklist session to change pa
+ rty before filing opens
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Hampshire: Last checklist session to change par
+ ty before filing opens
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-2028-03-03-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280303
+DTEND;VALUE=DATE:20280311
+SUMMARY:New Hampshire: Filing opens for primary candidates and for declara
+ tions of intent
+DESCRIPTION:Filing opens (closes March 10) for primary candidates and for 
+ declarations of intent\n\nLaw or source: RSA 655:14\; 655:14-a\nCheck it 
+ with the election office before relying on it.\nhttps://sc-liberty-net.gi
+ thub.io/lp-ballot-access-map/#nh
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nh
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Hampshire: Filing opens for primary candidates
+  and for declarations of intent
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Hampshire: Filing opens for primary candidates 
+ and for declarations of intent
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-2028-05-05-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:New Hampshire: Safe date to give nomination papers to town supervi
+ sors (confirm)
+DESCRIPTION:Safe date to give papers to town supervisors. The law says 'th
+ e Friday 5 weeks before the primary'\, which could be read as May 5 or Ma
+ y 12\n\nThis date was worked out or is approximate\, so confirm it first.
+ \n\nLaw or source: RSA 655:41\nCheck it with the election office before r
+ elying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#nh
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nh
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Hampshire: Safe date to give nomination papers
+  to town supervisors
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Hampshire: Safe date to give nomination papers 
+ to town supervisors
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-2028-06-02-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280602
+DTEND;VALUE=DATE:20280603
+SUMMARY:New Hampshire: Safe date to file nomination papers with the Secret
+ ary of State (confirm)
+DESCRIPTION:Safe date to file papers with the Secretary of State. 'The Fri
+ day one week before the primary' could be read as June 2 or June 9\n\nThi
+ s date was worked out or is approximate\, so confirm it first.\n\nLaw or 
+ source: RSA 655:43\nCheck it with the election office before relying on i
+ t.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#nh
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nh
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Hampshire: Safe date to file nomination papers
+  with the Secretary of State
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Hampshire: Safe date to file nomination papers 
+ with the Secretary of State
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-2028-06-13-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280613
+DTEND;VALUE=DATE:20280614
+SUMMARY:New Hampshire: State primary and write-in nominations
+DESCRIPTION:State primary and write-in nominations\n\nLaw or source: RSA 6
+ 53:8\nCheck it with the election office before relying on it.\nhttps://sc
+ -liberty-net.github.io/lp-ballot-access-map/#nh
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nh
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Hampshire: State primary and write-in nominati
+ ons
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Hampshire: State primary and write-in nominatio
+ ns
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nh-2028-06-19-6@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280619
+DTEND;VALUE=DATE:20280620
+SUMMARY:New Hampshire: Write-in winners file declarations
+DESCRIPTION:Write-in winners file declarations\n\nLaw or source: RSA 659:8
+ 8\nCheck it with the election office before relying on it.\nhttps://sc-li
+ berty-net.github.io/lp-ballot-access-map/#nh
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nh
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: New Hampshire: Write-in winners file declarations
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: New Hampshire: Write-in winners file declarations
+END:VALARM
+END:VEVENT
+END:VCALENDAR

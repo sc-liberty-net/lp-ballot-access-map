@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Colorado
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:co-2028-01-03-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280104
+SUMMARY:Colorado: Party membership date for candidates\, unless bylaws say
+  otherwise
+DESCRIPTION:Party membership date for candidates\, unless bylaws say other
+ wise\n\nLaw or source: C.R.S. 1-4-1304(2)\nCheck it with the election off
+ ice before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-acc
+ ess-map/#co
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#co
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Colorado: Party membership date for candidates\, u
+ nless bylaws say otherwise
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Colorado: Party membership date for candidates\, un
+ less bylaws say otherwise
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:co-2028-01-14-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:Colorado: New-party petition due
+DESCRIPTION:New-party petition due\n\nLaw or source: C.R.S. 1-4-1302\nChec
+ k it with the election office before relying on it.\nhttps://sc-liberty-n
+ et.github.io/lp-ballot-access-map/#co
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#co
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Colorado: New-party petition due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Colorado: New-party petition due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:co-2028-04-15-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280415
+DTEND;VALUE=DATE:20280416
+SUMMARY:Colorado: Last day for minor-party assembly
+DESCRIPTION:Last day for minor-party assembly (73 days before a June 27 pr
+ imary)\n\nLaw or source: C.R.S. 1-4-1304(1.5)(b)\nCheck it with the elect
+ ion office before relying on it.\nhttps://sc-liberty-net.github.io/lp-bal
+ lot-access-map/#co
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#co
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Colorado: Last day for minor-party assembly
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Colorado: Last day for minor-party assembly
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:co-2028-04-21-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280421
+DTEND;VALUE=DATE:20280422
+SUMMARY:Colorado: Certificate of designation
+DESCRIPTION:Certificate of designation (67 days before the primary\, under
+  HB26-1113)\n\nLaw or source: C.R.S. 1-4-1304(3) as amended\nCheck it wit
+ h the election office before relying on it.\nhttps://sc-liberty-net.githu
+ b.io/lp-ballot-access-map/#co
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#co
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Colorado: Certificate of designation
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Colorado: Certificate of designation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:co-2028-07-13-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280713
+DTEND;VALUE=DATE:20280714
+SUMMARY:Colorado: Unaffiliated candidate petitions due
+DESCRIPTION:Unaffiliated candidate petitions due\n\nLaw or source: C.R.S. 
+ 1-4-802\nCheck it with the election office before relying on it.\nhttps:/
+ /sc-liberty-net.github.io/lp-ballot-access-map/#co
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#co
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Colorado: Unaffiliated candidate petitions due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Colorado: Unaffiliated candidate petitions due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:co-2028-07-20-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280720
+DTEND;VALUE=DATE:20280721
+SUMMARY:Colorado: Write-in affidavit due
+DESCRIPTION:Write-in affidavit due\n\nLaw or source: C.R.S. 1-4-1102\nChec
+ k it with the election office before relying on it.\nhttps://sc-liberty-n
+ et.github.io/lp-ballot-access-map/#co
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#co
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Colorado: Write-in affidavit due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Colorado: Write-in affidavit due
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Idaho
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:id-2027-08-30-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:Idaho: First day to circulate a new-party petition for 2028
+DESCRIPTION:First day to circulate a new-party petition for 2028\n\nLaw or
+  source: Idaho Code 34-501(1)(c)\nCheck it with the election office befor
+ e relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#
+ id
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#id
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Idaho: First day to circulate a new-party petition
+  for 2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Idaho: First day to circulate a new-party petition 
+ for 2028
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:id-2027-11-30-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Idaho: Party tells the state who may vote in its primary
+DESCRIPTION:Party tells the state who may vote in its primary\n\nLaw or so
+ urce: Idaho Code 34-904A(2)\nCheck it with the election office before rel
+ ying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#id
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#id
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Idaho: Party tells the state who may vote in its p
+ rimary
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Idaho: Party tells the state who may vote in its pr
+ imary
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:id-2028-02-25-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280225
+DTEND;VALUE=DATE:20280226
+SUMMARY:Idaho: Party and independent candidate filing closes\; last day to
+  leave a party before the primary
+DESCRIPTION:Party and independent candidate filing closes\; last day to le
+ ave a party before the primary\n\nLaw or source: Idaho Code 34-704\, 34-4
+ 11A\nCheck it with the election office before relying on it.\nhttps://sc-
+ liberty-net.github.io/lp-ballot-access-map/#id
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#id
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Idaho: Party and independent candidate filing clos
+ es\; last day to leave a party before the primary
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Idaho: Party and independent candidate filing close
+ s\; last day to leave a party before the primary
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:id-2028-03-03-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280303
+DTEND;VALUE=DATE:20280304
+SUMMARY:Idaho: Write-in declarations due
+DESCRIPTION:Write-in declarations due\n\nLaw or source: Idaho Code 34-702A
+ \nCheck it with the election office before relying on it.\nhttps://sc-lib
+ erty-net.github.io/lp-ballot-access-map/#id
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#id
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Idaho: Write-in declarations due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Idaho: Write-in declarations due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:id-2028-08-01-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:Idaho: Independent presidential declaration and petition due
+DESCRIPTION:Independent presidential declaration and petition due\n\nLaw o
+ r source: Idaho Code 34-708A\nCheck it with the election office before re
+ lying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#id
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#id
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Idaho: Independent presidential declaration and pe
+ tition due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Idaho: Independent presidential declaration and pet
+ ition due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:id-2028-08-30-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280830
+DTEND;VALUE=DATE:20280831
+SUMMARY:Idaho: New-party petition due
+DESCRIPTION:New-party petition due\n\nLaw or source: Idaho Code 34-501(1)(
+ c)\nCheck it with the election office before relying on it.\nhttps://sc-l
+ iberty-net.github.io/lp-ballot-access-map/#id
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#id
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Idaho: New-party petition due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Idaho: New-party petition due
+END:VALARM
+END:VEVENT
+END:VCALENDAR

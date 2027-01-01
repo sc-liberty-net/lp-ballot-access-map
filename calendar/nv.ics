@@ -1,0 +1,180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Nevada
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nv-2027-12-31-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Nevada: Last day to change party before running in a major-party p
+ rimary
+DESCRIPTION:Last day to change party before running in a major-party prima
+ ry\n\nLaw or source: NRS 293.176\nCheck it with the election office befor
+ e relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#
+ nv
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nv
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Nevada: Last day to change party before running in
+  a major-party primary
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Nevada: Last day to change party before running in 
+ a major-party primary
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nv-2028-03-17-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280317
+DTEND;VALUE=DATE:20280318
+SUMMARY:Nevada: LP candidate list\, declarations and fees due
+DESCRIPTION:LP candidate list\, declarations and fees due (window opens Ma
+ rch 6)\n\nLaw or source: NRS 293.1725\nCheck it with the election office 
+ before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-
+ map/#nv
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nv
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Nevada: LP candidate list\, declarations and fees 
+ due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Nevada: LP candidate list\, declarations and fees d
+ ue
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nv-2028-06-01-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280601
+DTEND;VALUE=DATE:20280602
+SUMMARY:Nevada: New-party petition due
+DESCRIPTION:New-party petition due\n\nLaw or source: NRS 293.1715(2)(c)\nC
+ heck it with the election office before relying on it.\nhttps://sc-libert
+ y-net.github.io/lp-ballot-access-map/#nv
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nv
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Nevada: New-party petition due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Nevada: New-party petition due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nv-2028-06-16-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280616
+DTEND;VALUE=DATE:20280617
+SUMMARY:Nevada: Independent petitions due
+DESCRIPTION:Independent petitions due\n\nLaw or source: NRS 293.200\nCheck
+  it with the election office before relying on it.\nhttps://sc-liberty-ne
+ t.github.io/lp-ballot-access-map/#nv
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nv
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Nevada: Independent petitions due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Nevada: Independent petitions due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nv-2028-07-28-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280728
+DTEND;VALUE=DATE:20280729
+SUMMARY:Nevada: Last ballot change for replacements
+DESCRIPTION:Last ballot change for replacements\n\nLaw or source: NRS 293.
+ 165\nCheck it with the election office before relying on it.\nhttps://sc-
+ liberty-net.github.io/lp-ballot-access-map/#nv
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nv
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Nevada: Last ballot change for replacements
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Nevada: Last ballot change for replacements
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nv-2028-08-11-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280811
+DTEND;VALUE=DATE:20280812
+SUMMARY:Nevada: Independent presidential petition due
+DESCRIPTION:Independent presidential petition due\n\nLaw or source: NRS 29
+ 8.109\nCheck it with the election office before relying on it.\nhttps://s
+ c-liberty-net.github.io/lp-ballot-access-map/#nv
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nv
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Nevada: Independent presidential petition due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Nevada: Independent presidential petition due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nv-2028-08-29-6@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280829
+DTEND;VALUE=DATE:20280830
+SUMMARY:Nevada: LP presidential certificate and electors
+DESCRIPTION:LP presidential certificate and electors\n\nLaw or source: NRS
+  293.1725\, 298.035\nCheck it with the election office before relying on 
+ it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#nv
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nv
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Nevada: LP presidential certificate and electors
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Nevada: LP presidential certificate and electors
+END:VALARM
+END:VEVENT
+END:VCALENDAR

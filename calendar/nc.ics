@@ -1,0 +1,163 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: North Carolina
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nc-2027-07-02-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:North Carolina: Filing opens at noon for partisan city offices
+DESCRIPTION:Filing opens at noon for partisan city offices\n\nLaw or sourc
+ e: N.C. Gen. Stat. 163-291\nCheck it with the election office before rely
+ ing on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#nc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nc
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: North Carolina: Filing opens at noon for partisan 
+ city offices
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: North Carolina: Filing opens at noon for partisan c
+ ity offices
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-2027-07-16-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:North Carolina: Filing closes at noon for partisan city offices
+DESCRIPTION:Filing closes at noon for partisan city offices\n\nLaw or sour
+ ce: N.C. Gen. Stat. 163-291\nCheck it with the election office before rel
+ ying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#nc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nc
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: North Carolina: Filing closes at noon for partisan
+  city offices
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: North Carolina: Filing closes at noon for partisan 
+ city offices
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-2027-09-18-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:North Carolina: Last day to be registered Libertarian to file on D
+ ecember 17 (confirm)
+DESCRIPTION:Last day to be registered Libertarian to file on December 17 (
+ 90 days\, by calculation)\n\nThis date was worked out or is approximate\,
+  so confirm it first.\n\nLaw or source: N.C. Gen. Stat. 163-106.1\nCheck 
+ it with the election office before relying on it.\nhttps://sc-liberty-net
+ .github.io/lp-ballot-access-map/#nc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nc
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: North Carolina: Last day to be registered Libertar
+ ian to file on December 17
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: North Carolina: Last day to be registered Libertari
+ an to file on December 17
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-2027-11-02-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:North Carolina: City elections
+DESCRIPTION:City elections\n\nLaw or source: N.C. Gen. Stat. 163-279\nChec
+ k it with the election office before relying on it.\nhttps://sc-liberty-n
+ et.github.io/lp-ballot-access-map/#nc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nc
+CATEGORIES:Elections & Counts
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: North Carolina: City elections
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: North Carolina: City elections
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-2027-12-06-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:North Carolina: Filing opens at noon for 2028 offices
+DESCRIPTION:Filing opens at noon for 2028 offices\n\nLaw or source: N.C. G
+ en. Stat. 163-106.2\nCheck it with the election office before relying on 
+ it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#nc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nc
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: North Carolina: Filing opens at noon for 2028 offi
+ ces
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: North Carolina: Filing opens at noon for 2028 offic
+ es
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nc-2027-12-17-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:North Carolina: Filing closes at noon for 2028 offices
+DESCRIPTION:Filing closes at noon for 2028 offices\n\nLaw or source: N.C. 
+ Gen. Stat. 163-106.2\nCheck it with the election office before relying on
+  it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#nc
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#nc
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: North Carolina: Filing closes at noon for 2028 off
+ ices
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: North Carolina: Filing closes at noon for 2028 offi
+ ces
+END:VALARM
+END:VEVENT
+END:VCALENDAR

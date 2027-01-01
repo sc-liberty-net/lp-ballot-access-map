@@ -1,0 +1,226 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Massachusetts
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ma-2027-05-30-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Massachusetts: About the last day to leave another party and still
+  seek a 2028 Libertarian legislative nomination (confirm)
+DESCRIPTION:About one year before the 2028 district filing date: last time
+  to leave another party and still seek a Libertarian legislative nominati
+ on\n\nThis date was worked out or is approximate\, so confirm it first.\n
+ \nLaw or source: M.G.L. c. 53\, sec. 48\nCheck it with the election offic
+ e before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-acces
+ s-map/#ma
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ma
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Massachusetts: About the last day to leave another
+  party and still seek a 2028 Libertarian legislative nomination
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Massachusetts: About the last day to leave another 
+ party and still seek a 2028 Libertarian legislative nomination
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-08-01-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Massachusetts: Last day for the state committee to ask the state n
+ ot to run its presidential primary\, if it wants that
+DESCRIPTION:Last day for the state committee to ask the state not to run i
+ ts presidential primary\, if it wants that\n\nLaw or source: M.G.L. c. 53
+ \, sec. 2\nCheck it with the election office before relying on it.\nhttps
+ ://sc-liberty-net.github.io/lp-ballot-access-map/#ma
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ma
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Massachusetts: Last day for the state committee to
+  ask the state not to run its presidential primary\, if it wants that
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Massachusetts: Last day for the state committee to 
+ ask the state not to run its presidential primary\, if it wants that
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-11-16-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Massachusetts: Papers due for state\, ward and town committee cand
+ idates
+DESCRIPTION:Papers due for state\, ward and town committee candidates (thi
+ rd Tuesday in November)\n\nLaw or source: M.G.L. c. 53\, sec. 48\nCheck i
+ t with the election office before relying on it.\nhttps://sc-liberty-net.
+ github.io/lp-ballot-access-map/#ma
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ma
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Massachusetts: Papers due for state\, ward and tow
+ n committee candidates
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Massachusetts: Papers due for state\, ward and town
+  committee candidates
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-01-07-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+SUMMARY:Massachusetts: Papers due for presidential primary candidates
+DESCRIPTION:Papers due for presidential primary candidates (first Friday i
+ n January)\n\nLaw or source: M.G.L. c. 53\, sec. 48\nCheck it with the el
+ ection office before relying on it.\nhttps://sc-liberty-net.github.io/lp-
+ ballot-access-map/#ma
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ma
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Massachusetts: Papers due for presidential primary
+  candidates
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Massachusetts: Papers due for presidential primary 
+ candidates
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-03-01-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280302
+SUMMARY:Massachusetts: About when legislative candidates must be enrolled 
+ Libertarian (confirm)
+DESCRIPTION:About 90 days before filing: legislative candidates must be en
+ rolled Libertarian\n\nThis date was worked out or is approximate\, so con
+ firm it first.\n\nLaw or source: M.G.L. c. 53\, sec. 48\nCheck it with th
+ e election office before relying on it.\nhttps://sc-liberty-net.github.io
+ /lp-ballot-access-map/#ma
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ma
+CATEGORIES:Registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Massachusetts: About when legislative candidates m
+ ust be enrolled Libertarian
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Massachusetts: About when legislative candidates mu
+ st be enrolled Libertarian
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-05-30-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280530
+DTEND;VALUE=DATE:20280531
+SUMMARY:Massachusetts: District nomination papers due\, party and non-part
+ y
+DESCRIPTION:District nomination papers due\, party and non-party\n\nLaw or
+  source: M.G.L. c. 53\, secs. 10\, 48\nCheck it with the election office 
+ before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-
+ map/#ma
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ma
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Massachusetts: District nomination papers due\, pa
+ rty and non-party
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Massachusetts: District nomination papers due\, par
+ ty and non-party
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-06-06-6@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280606
+DTEND;VALUE=DATE:20280607
+SUMMARY:Massachusetts: Party papers due for Congress and statewide office
+DESCRIPTION:Party papers due for Congress and statewide office\n\nLaw or s
+ ource: M.G.L. c. 53\, sec. 48\nCheck it with the election office before r
+ elying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ma
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ma
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Massachusetts: Party papers due for Congress and s
+ tatewide office
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Massachusetts: Party papers due for Congress and st
+ atewide office
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-09-12-7@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280912
+DTEND;VALUE=DATE:20280913
+SUMMARY:Massachusetts: State chair files presidential electors
+DESCRIPTION:State chair files presidential electors\n\nLaw or source: M.G.
+ L. c. 53\, sec. 8\nCheck it with the election office before relying on it
+ .\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#ma
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#ma
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Massachusetts: State chair files presidential elec
+ tors
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Massachusetts: State chair files presidential elect
+ ors
+END:VALARM
+END:VEVENT
+END:VCALENDAR

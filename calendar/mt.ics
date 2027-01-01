@@ -1,0 +1,160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Montana
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mt-2027-06-03-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Montana: First day to hand in new-party petition sheets
+DESCRIPTION:First day to hand in new-party petition sheets\n\nLaw or sourc
+ e: MCA 13-10-606(3)\nCheck it with the election office before relying on 
+ it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#mt
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mt
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Montana: First day to hand in new-party petition s
+ heets
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Montana: First day to hand in new-party petition sh
+ eets
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-2028-02-04-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280204
+DTEND;VALUE=DATE:20280205
+SUMMARY:Montana: New-party petition sheets due at counties
+DESCRIPTION:New-party petition sheets due at counties\n\nLaw or source: MC
+ A 13-10-606(3)\nCheck it with the election office before relying on it.\n
+ https://sc-liberty-net.github.io/lp-ballot-access-map/#mt
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mt
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Montana: New-party petition sheets due at counties
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Montana: New-party petition sheets due at counties
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-2028-03-08-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:Montana: LP candidate declarations due
+DESCRIPTION:LP candidate declarations due (window opens February 22)\n\nLa
+ w or source: MCA 13-10-201(7)\nCheck it with the election office before r
+ elying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#mt
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mt
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Montana: LP candidate declarations due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Montana: LP candidate declarations due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-2028-06-05-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:Montana: Independent petitions filed before the June 6 primary\; c
+ ounties a week earlier
+DESCRIPTION:Independent petitions filed before the June 6 primary\; counti
+ es a week earlier\n\nLaw or source: MCA 13-10-503\nCheck it with the elec
+ tion office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ba
+ llot-access-map/#mt
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mt
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Montana: Independent petitions filed before the Ju
+ ne 6 primary\; counties a week earlier
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Montana: Independent petitions filed before the Jun
+ e 6 primary\; counties a week earlier
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-2028-08-09-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280809
+DTEND;VALUE=DATE:20280810
+SUMMARY:Montana: Write-in declarations due for November
+DESCRIPTION:Write-in declarations due for November\n\nLaw or source: MCA 1
+ 3-10-211\nCheck it with the election office before relying on it.\nhttps:
+ //sc-liberty-net.github.io/lp-ballot-access-map/#mt
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mt
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Montana: Write-in declarations due for November
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Montana: Write-in declarations due for November
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mt-2028-08-23-5@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280823
+DTEND;VALUE=DATE:20280824
+SUMMARY:Montana: Presidential petitions due\; last day to appoint replacem
+ ents
+DESCRIPTION:Presidential petitions due\; last day to appoint replacements\
+ n\nLaw or source: MCA 13-10-504\, 13-10-327\nCheck it with the election o
+ ffice before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-a
+ ccess-map/#mt
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mt
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Montana: Presidential petitions due\; last day to 
+ appoint replacements
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Montana: Presidential petitions due\; last day to a
+ ppoint replacements
+END:VALARM
+END:VEVENT
+END:VCALENDAR

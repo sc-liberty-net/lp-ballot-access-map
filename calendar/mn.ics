@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sc-liberty-net//Ballot Access Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Libertarian Ballot Deadlines: Minnesota
+X-WR-CALDESC:Filing\, petition\, registration\, and party deadlines for Li
+ bertarians. Research\, not legal advice: confirm each date with the elect
+ ion office.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mn-2026-12-31-0@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Minnesota: File minor party certification with the Secretary of St
+ ate
+DESCRIPTION:File minor party certification with the Secretary of State\n\n
+ Law or source: Minn. Stat. 200.02\, subd. 23(a)\nCheck it with the electi
+ on office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ball
+ ot-access-map/#mn
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mn
+CATEGORIES:Party Steps
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Minnesota: File minor party certification with the
+  Secretary of State
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Minnesota: File minor party certification with the 
+ Secretary of State
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-2028-05-16-1@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280516
+DTEND;VALUE=DATE:20280517
+SUMMARY:Minnesota: Filing and petition signing open
+DESCRIPTION:Filing and petition signing open\n\nLaw or source: Minn. Stat.
+  204B.09\, subd. 1\nCheck it with the election office before relying on i
+ t.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#mn
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mn
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Minnesota: Filing and petition signing open
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Minnesota: Filing and petition signing open
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-2028-05-30-2@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280530
+DTEND;VALUE=DATE:20280531
+SUMMARY:Minnesota: Petitions and affidavits due\, 5 p.m.
+DESCRIPTION:Petitions and affidavits due\, 5 p.m.\n\nLaw or source: Minn. 
+ Stat. 204B.09\, subd. 1\nCheck it with the election office before relying
+  on it.\nhttps://sc-liberty-net.github.io/lp-ballot-access-map/#mn
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mn
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Minnesota: Petitions and affidavits due\, 5 p.m.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Minnesota: Petitions and affidavits due\, 5 p.m.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-2028-08-22-3@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20280822
+DTEND;VALUE=DATE:20280823
+SUMMARY:Minnesota: Presidential petition due
+DESCRIPTION:Presidential petition due (77 days before the election)\n\nLaw
+  or source: Minn. Stat. 204B.09\, subd. 1(c)\nCheck it with the election 
+ office before relying on it.\nhttps://sc-liberty-net.github.io/lp-ballot-
+ access-map/#mn
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mn
+CATEGORIES:Petitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Minnesota: Presidential petition due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Minnesota: Presidential petition due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mn-2028-10-19-4@lp-ballot-access-map
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20281019
+DTEND;VALUE=DATE:20281020
+SUMMARY:Minnesota: Write-in request due
+DESCRIPTION:Write-in request due\n\nLaw or source: Minn. Stat. 204B.09\, s
+ ubd. 3\nCheck it with the election office before relying on it.\nhttps://
+ sc-liberty-net.github.io/lp-ballot-access-map/#mn
+URL:https://sc-liberty-net.github.io/lp-ballot-access-map/#mn
+CATEGORIES:Filing
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P29DT15H
+DESCRIPTION:In 30 days: Minnesota: Write-in request due
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P6DT15H
+DESCRIPTION:In 7 days: Minnesota: Write-in request due
+END:VALARM
+END:VEVENT
+END:VCALENDAR
